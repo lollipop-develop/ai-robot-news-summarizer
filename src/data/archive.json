@@ -1,5 +1,548 @@
 [
   {
+    "date": "2026-12-01",
+    "trends": [
+      "人間型ロボットの制御と能力の高度化：全身制御、多体協調、リアルタイム触覚フィードバック、自然な動き生成など、人間型ロボットの複雑なタスク実行能力と堅牢性が飛躍的に向上しています。",
+      "物理AIの応用拡大とエコシステム強化：製造業の効率化、重要インフラ建設、スマートセンサー開発、ロボットの運用・管理ツールなど、物理AIの実世界への応用が広がり、スタートアップ支援や開発基盤の整備も進んでいます。",
+      "シミュレーションと学習環境の進化：高速かつリアルな神経シミュレーション、3D具現化推論、設計レビューにおけるAI活用など、ロボットの学習と開発を加速させるシミュレーション技術やAI支援ツールの進化が著しいです。"
+    ],
+    "categories": {
+      "論文・技術研究": [
+        {
+          "title": "三菱電機、パズルキューブを0.081秒で解く世界最速ロボットを開発",
+          "link": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news065.html",
+          "source": "MONOist",
+          "publishedAt": "2026-12-01T07:30:00.000Z",
+          "summary": "三菱電機は、自社FA機器と制御技術を融合したロボット「TOKUFASTbot Ver.2」で、パズルキューブを0.081秒で解き、ギネス世界記録を更新しました。この技術は、超高速で複雑な作業をこなすロボット開発における重要な進歩を示し、将来の産業応用への可能性を広げます。",
+          "impactScore": 8,
+          "imageUrl": "https://image.itmedia.co.jp/mn/articles/2612/01/l_mn1201_mitsubishi_001_w490.jpg"
+        },
+        {
+          "title": "Generative Bionics、人間型ロボットを6ヶ月で開発：人間生体力学と物理AIの融合",
+          "link": "https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/",
+          "source": "The Robot Report",
+          "publishedAt": "2026-12-01T05:34:29.000Z",
+          "summary": "Generative Bionicsは、人間生体力学、物理AI、産業速度を組み合わせた人間型ロボットをわずか6ヶ月で開発しました。この迅速な開発は、高度なロボット工学とAIの統合を加速させ、ヒューマノイド技術の進化を大きく前進させるものです。",
+          "impactScore": 9,
+          "imageUrl": "https://www.therobotreport.com/wp-content/uploads/2026/11/episode-272-featured.jpg"
+        },
+        {
+          "title": "人間型ロボットには位置フィードバック以上の制御が必要：直接的な力・トルクセンシングの重要性",
+          "link": "https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/",
+          "source": "The Robot Report",
+          "publishedAt": "2026-11-30T18:22:07.000Z",
+          "summary": "人間型ロボットの開発では、従来の姿勢フィードバックを超え、直接的な力・トルクセンシングが移動、器用さ、安全性、リアルタイム制御の向上に不可欠であることが示されました。これにより、ロボットがより複雑な環境で人間のように動作する能力が高まります。",
+          "impactScore": 8,
+          "imageUrl": "https://www.therobotreport.com/wp-content/uploads/2026/11/Torque-sensing-featured.jpg"
+        },
+        {
+          "title": "エンドツーエンド全身制御パイプラインによる共有ポリシー型2体協調人間型ロボットの物体運搬",
+          "link": "https://arxiv.org/abs/2611.37971",
+          "source": "arXiv",
+          "publishedAt": "2026-12-01T05:00:00.000Z",
+          "summary": "本研究は、2体の人間型ロボットが連携して物体を運搬する全身制御パイプラインを提案。Isaac SimでPPO学習されたUnitree G1ロボットが、人間と物体のモーションキャプチャを基に、複雑な協調動作を実現しました。これにより、人間型ロボットの多体協調作業能力が飛躍的に向上します。",
+          "impactScore": 9,
+          "imageUrl": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+        },
+        {
+          "title": "RT$^2$C：リアルタイムチャンキングにおける触覚フィードバックループの閉鎖による器用な操作",
+          "link": "https://arxiv.org/abs/2611.38170",
+          "source": "arXiv",
+          "publishedAt": "2026-12-01T05:00:00.000Z",
+          "summary": "本研究は、器用なロボット操作において触覚フィードバックをリアルタイムで活用する「RT$^2$C」フレームワークを提案しました。視覚言語行動モデルと反射的触覚モジュールを組み合わせることで、接触を伴う複雑な操作タスクでのロバスト性が大幅に向上し、ロボットの器用さが飛躍的に進化します。",
+          "impactScore": 9,
+          "imageUrl": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+        },
+        {
+          "title": "AnSER：還元次数表現に基づく堅牢な人間型ロボット制御のための足首と踏み込みの活用学習",
+          "link": "https://arxiv.org/abs/2611.38331",
+          "source": "arXiv",
+          "publishedAt": "2026-12-01T05:00:00.000Z",
+          "summary": "人間型ロボットの堅牢な二足歩行を実現するため、AnSERフレームワークが開発されました。足踏み計画と全身制御を単一のポリシーに統合し、足首の回復条件を利用して不要な踏み込みを削減。これにより、挑戦的な外乱下でも自然で堅牢な歩行を達成し、ヒューマノイドの実用化を加速します。",
+          "impactScore": 9,
+          "imageUrl": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+        },
+        {
+          "title": "FMP：人間型ロボット制御のためのフローマッチングモーション事前学習",
+          "link": "https://arxiv.org/abs/2611.38630",
+          "source": "arXiv",
+          "publishedAt": "2026-12-01T05:00:00.000Z",
+          "summary": "本研究は、人間型ロボットが自然でタスクに適した動きを学習するためのFMP（Flow-Matching Motion Prior）を提案しました。人間動作データを活用し、ポリシー学習を明示的なタスク条件付きリファレンスでガイドすることで、シミュレーションと実機両方で複雑な技能習得を可能にします。",
+          "impactScore": 9,
+          "imageUrl": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+        },
+        {
+          "title": "触覚監督コード：デモンストレーション事前学習と触覚監督によるロボットエージェントの基礎固め",
+          "link": "https://arxiv.org/abs/2611.38632",
+          "source": "arXiv",
+          "publishedAt": "2026-12-01T05:00:00.000Z",
+          "summary": "本研究は、デモンストレーションからの事前学習と触覚監督を組み合わせることで、ロボットエージェントが現実世界の接触豊富な操作タスクで成功するためのCaTSフレームワークを提案。これにより、エージェントがコードとして生成したポリシーの物理的な接地能力が大幅に向上し、実世界でのロバストな操作を実現します。",
+          "impactScore": 9,
+          "imageUrl": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+        },
+        {
+          "title": "Robo3D-VLM：ロボット操作における3Dによる具現化された推論の基礎固め",
+          "link": "https://arxiv.org/abs/2611.38702",
+          "source": "arXiv",
+          "publishedAt": "2026-12-01T05:00:00.000Z",
+          "summary": "Robo3D-VLMは、ロボット操作のための3D具現化推論を可能にする7B VLMです。ピクセルアラインされたポイントマップを視覚トークンに融合し、あらゆる推論ステップを3Dポイントで表現することで、シーン理解から接触・配置までの一連のタスクを高い成功率で実行し、ロボット操作の新たな基準を打ち立てました。",
+          "impactScore": 9,
+          "imageUrl": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+        }
+      ],
+      "実用・社会実装": [
+        {
+          "title": "日立が生成AIで製造ナレッジを統合、工数約50%削減を実現する新基盤「HMAX」を提供",
+          "link": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news067.html",
+          "source": "MONOist",
+          "publishedAt": "2026-12-01T07:00:00.000Z",
+          "summary": "日立製作所は、製造業向けに構造化データと生成AIを組み合わせた「設計製造ナレッジプラットフォームHMAX Industry」を提供開始しました。これにより、部門横断の知識統合と意思決定の高度化を図り、日立ハイテクでの実証では検索時間の月14時間削減など、工数を約50%削減できることを確認しました。",
+          "impactScore": 6,
+          "imageUrl": "https://image.itmedia.co.jp/mn/articles/2612/01/cover_news067.jpg"
+        },
+        {
+          "title": "オムロンデジタルとSmart Craftが協業、製造業のスマートファクトリー化を推進",
+          "link": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news044.html",
+          "source": "MONOist",
+          "publishedAt": "2026-12-01T04:30:00.000Z",
+          "summary": "オムロンデジタルとSmart Craftは、製造業のスマートファクトリー化に向けて協業を開始しました。クラウドMES「Smart Craft」の販売・導入支援に加え、2027年からはMESと構内物流制御システムの連携検証を進め、製造現場全体の効率化と自動化を加速させます。",
+          "impactScore": 6,
+          "imageUrl": "https://image.itmedia.co.jp/mn/articles/2612/01/l_mn1201_omron_smartcraft_001.jpg"
+        },
+        {
+          "title": "ロボットはアメリカが原子力発電所をより迅速に建設するのに貢献できるか？",
+          "link": "https://www.therobotreport.com/can-robots-help-america-build-nuclear-reactors-faster/",
+          "source": "The Robot Report",
+          "publishedAt": "2026-11-30T17:35:20.000Z",
+          "summary": "米国は中国に比べて原子力発電所の建設速度で課題を抱えていますが、Everstar社はロボット技術がこのギャップを埋める可能性を指摘しています。ロボットによる建設自動化は、重要なインフラ整備の効率化と加速に貢献し、エネルギー安全保障にも影響を与えます。",
+          "impactScore": 6,
+          "imageUrl": "https://www.therobotreport.com/wp-content/uploads/2026/11/titan-factory-featured.jpg"
+        },
+        {
+          "title": "VizMini2：ROS 2ロボットをスマートフォンやPCで操作・可視化するオープンソースツール",
+          "link": "https://discourse.openrobotics.org/t/vizmini2-rviz-and-ros-2-tools-on-your-phone-and-pc-now-open-source-no-account-no-ads/60414",
+          "source": "ROS Discourse",
+          "publishedAt": "2026-11-30T07:31:28.000Z",
+          "summary": "VizMini2は、ROS 2ロボットをスマートフォンやPCから操作・可視化できるオープンソースアプリとしてリリースされました。RVizライクな3Dビュー、ダッシュボード、テレポート機能などを提供し、アカウント不要・広告なしで利用可能。ロボット開発者や運用者にとって、より手軽で強力なツールとなります。",
+          "impactScore": 7,
+          "imageUrl": "https://emoji.discourse-cdn.com/noto/folded_hands.png?v=16"
+        }
+      ],
+      "ビジネス・投資・経済": [
+        {
+          "title": "MassRobotics、AWS、NVIDIAが物理AIスタートアップを支援するフェローシッププログラムを発表",
+          "link": "https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/",
+          "source": "The Robot Report",
+          "publishedAt": "2026-11-30T21:27:48.000Z",
+          "summary": "MassRobotics、AWS、NVIDIAは、物理AI分野のスタートアップを支援する第3回「Physical AI Fellowship」を発表しました。このプログラムは、エンジニアリングサポート、専門家メンターシップ、最大20万ドルのAWSクレジットを通じて、ロボットスタートアップの開発と商業化を加速させます。",
+          "impactScore": 7,
+          "imageUrl": "https://www.therobotreport.com/wp-content/uploads/2026/11/IMG_3936-1-1500x1000-1-e1796073703231.jpg"
+        },
+        {
+          "title": "中国、ロボット関連技術に輸出規制を導入",
+          "link": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/",
+          "source": "The Robot Report",
+          "publishedAt": "2026-11-30T21:04:29.000Z",
+          "summary": "中国政府は、特定のロボット、コンポーネント、ソフトウェア、および関連技術に対する新たな輸出規制を課しました。この措置は、世界のサプライチェーンに混乱をもたらし、国際的なロボット産業関係を複雑化させる可能性があり、技術覇権争いの激化を示唆しています。",
+          "impactScore": 8,
+          "imageUrl": "https://www.therobotreport.com/wp-content/uploads/2026/11/agibot-featured.jpg"
+        }
+      ]
+    },
+    "otherArticles": [
+      {
+        "title": "日本精工、ヒューマノイド向け薄肉深溝玉軸受「67シリーズ」追加　省電力化に貢献",
+        "link": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news052.html",
+        "source": "MONOist",
+        "publishedAt": "2026-12-01T05:30:00.000Z"
+      },
+      {
+        "title": "日本初、廃食用油由来の「環境価値付き軽油」供給へ",
+        "link": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news020.html",
+        "source": "MONOist",
+        "publishedAt": "2026-12-01T05:00:00.000Z"
+      },
+      {
+        "title": "造形エリアを3分割して生産性向上、新型MultiJet方式3Dプリンタ「MJP 300」",
+        "link": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news018.html",
+        "source": "MONOist",
+        "publishedAt": "2026-12-01T04:00:00.000Z"
+      },
+      {
+        "title": "米データセンター特需は失速するのか　中間選挙後に現地事業者が語った意外な本音",
+        "link": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news028.html",
+        "source": "MONOist",
+        "publishedAt": "2026-12-01T03:00:00.000Z"
+      },
+      {
+        "title": "機械設計の本質と設計者の役割／成長拡大に向けたオンセミの事業戦略",
+        "link": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news051.html",
+        "source": "MONOist",
+        "publishedAt": "2026-12-01T01:30:00.000Z"
+      },
+      {
+        "title": "Altera衰退の端緒となった14nmプロセスの混乱、そしてIntelによる買収へ",
+        "link": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news017.html",
+        "source": "MONOist",
+        "publishedAt": "2026-12-01T00:00:00.000Z"
+      },
+      {
+        "title": "機械設計とは何か？　技術が進化しても変わらぬ“設計者の役割”",
+        "link": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news012.html",
+        "source": "MONOist",
+        "publishedAt": "2026-11-30T23:00:00.000Z"
+      },
+      {
+        "title": "「セキュリティ根性論」はNG　NICTが語るサイバー攻撃動向と積み重ね対策の重要性",
+        "link": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news037.html",
+        "source": "MONOist",
+        "publishedAt": "2026-11-30T22:00:00.000Z"
+      },
+      {
+        "title": "オンセミが採用を拡大、ニデックや豊田自動織機に加えパナソニックグループも",
+        "link": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news050.html",
+        "source": "MONOist",
+        "publishedAt": "2026-11-30T21:30:00.000Z"
+      },
+      {
+        "title": "フレキシブルディスプレイに使える低温硬化レジスト材料、低反射とIR透過に対応",
+        "link": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news022.html",
+        "source": "MONOist",
+        "publishedAt": "2026-11-30T21:00:00.000Z"
+      },
+      {
+        "title": "ジュラルミン削り出し財布、紙幣を折らずにスルッと収納",
+        "link": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news073.html",
+        "source": "MONOist",
+        "publishedAt": "2026-11-30T08:00:00.000Z"
+      },
+      {
+        "title": "全体空調では届かない局所の温湿度を一定に　1台4役の「精密空調機」",
+        "link": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news032.html",
+        "source": "MONOist",
+        "publishedAt": "2026-11-30T07:00:00.000Z"
+      },
+      {
+        "title": "村田製作所が世界SCM競技会で初優勝 、13カ国33チームの頂点に",
+        "link": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news060.html",
+        "source": "MONOist",
+        "publishedAt": "2026-11-30T06:30:00.000Z"
+      },
+      {
+        "title": "国際規格対応で柔軟拡張、横河電機が中小プラント向けPLCを発売",
+        "link": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news017.html",
+        "source": "MONOist",
+        "publishedAt": "2026-11-30T06:00:00.000Z"
+      },
+      {
+        "title": "生成AI向け材料を増産へ、旭化成がJNCと組む先端半導体戦略の狙い",
+        "link": "https://monoist.itmedia.co.jp/mn/articles/2611/28/news011.html",
+        "source": "MONOist",
+        "publishedAt": "2026-11-30T05:00:00.000Z"
+      },
+      {
+        "title": "3D CADモデル上で設計リスクとその根拠を可視化、AI設計レビュー技術で特許取得",
+        "link": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news012.html",
+        "source": "MONOist",
+        "publishedAt": "2026-11-30T04:00:00.000Z"
+      },
+      {
+        "title": "3代目「CX-5」のひみつ",
+        "link": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news013.html",
+        "source": "MONOist",
+        "publishedAt": "2026-11-30T03:30:00.000Z"
+      },
+      {
+        "title": "Princeton scientists build a computer with living brain cells that could transform AI",
+        "link": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+        "source": "ScienceDaily Robotics",
+        "publishedAt": "2026-12-01T00:06:49.000Z"
+      },
+      {
+        "title": "Why do some robots feel creepy? We deliberately built one to find out",
+        "link": "https://robohub.org/why-do-some-robots-feel-creepy-we-deliberately-built-one-to-find-out/",
+        "source": "Robohub",
+        "publishedAt": "2026-11-30T09:34:17.000Z"
+      },
+      {
+        "title": "These tiny drones are powered by sound",
+        "link": "https://robohub.org/these-tiny-drones-are-powered-by-sound/",
+        "source": "Robohub",
+        "publishedAt": "2026-08-24T09:53:49.000Z"
+      },
+      {
+        "title": "OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness",
+        "link": "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-01T10:37:11.000Z"
+      },
+      {
+        "title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
+        "link": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
+        "source": "The Decoder",
+        "publishedAt": "2026-11-30T20:00:35.000Z"
+      },
+      {
+        "title": "OpenAI would rather have no superintelligence than one that takes control from humanity",
+        "link": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/",
+        "source": "The Decoder",
+        "publishedAt": "2026-11-30T19:38:08.000Z"
+      },
+      {
+        "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers",
+        "link": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
+        "source": "The Decoder",
+        "publishedAt": "2026-11-30T19:10:31.000Z"
+      },
+      {
+        "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
+        "link": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
+        "source": "The Decoder",
+        "publishedAt": "2026-11-30T14:55:18.000Z"
+      },
+      {
+        "title": "Clearing an accused author took early drafts, emails, and interviews after an AI detector got it wrong",
+        "link": "https://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong/",
+        "source": "The Decoder",
+        "publishedAt": "2026-11-30T14:23:14.000Z"
+      },
+      {
+        "title": "Amazon starts rolling out AI office tools in December, betting AI will take over most document work",
+        "link": "https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/",
+        "source": "The Decoder",
+        "publishedAt": "2026-11-30T13:57:13.000Z"
+      },
+      {
+        "title": "Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027",
+        "link": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/",
+        "source": "The Decoder",
+        "publishedAt": "2026-11-30T13:56:35.000Z"
+      },
+      {
+        "title": "Norbit WBMS ROS2 driver, existent or ongoing efforts?",
+        "link": "https://discourse.openrobotics.org/t/norbit-wbms-ros2-driver-existent-or-ongoing-efforts/60464",
+        "source": "ROS Discourse",
+        "publishedAt": "2026-12-01T09:58:28.000Z"
+      },
+      {
+        "title": "How can I use CPU Lidar on Gazebo Harmonic?",
+        "link": "https://discourse.openrobotics.org/t/how-can-i-use-cpu-lidar-on-gazebo-harmonic/60463",
+        "source": "ROS Discourse",
+        "publishedAt": "2026-12-01T09:15:01.000Z"
+      },
+      {
+        "title": "Ros2_pulse 0.9: topic rates per DDS domain, now in apt testing for Humble to Lyrical",
+        "link": "https://discourse.openrobotics.org/t/ros2-pulse-0-9-topic-rates-per-dds-domain-now-in-apt-testing-for-humble-to-lyrical/60453",
+        "source": "ROS Discourse",
+        "publishedAt": "2026-12-01T06:33:19.000Z"
+      },
+      {
+        "title": "Beware not all Ouster Rev 8 are woth color sensing!",
+        "link": "https://discourse.openrobotics.org/t/beware-not-all-ouster-rev-8-are-woth-color-sensing/60445",
+        "source": "ROS Discourse",
+        "publishedAt": "2026-12-01T01:46:26.000Z"
+      },
+      {
+        "title": "I spent Thanksgiving break turning ordinary sensors into intelligent ROS 2 network nodes! 🤖",
+        "link": "https://discourse.openrobotics.org/t/i-spent-thanksgiving-break-turning-ordinary-sensors-into-intelligent-ros-2-network-nodes/60442",
+        "source": "ROS Discourse",
+        "publishedAt": "2026-11-30T23:52:58.000Z"
+      },
+      {
+        "title": "New Packages for Kilted Kaiju 2026-11-30",
+        "link": "https://discourse.openrobotics.org/t/new-packages-for-kilted-kaiju-2026-11-30/60441",
+        "source": "ROS Discourse",
+        "publishedAt": "2026-11-30T22:51:43.000Z"
+      },
+      {
+        "title": "ROS F.A.I.R.y: a dashcam for your robot's field missions (ROS 2 Jazzy)",
+        "link": "https://discourse.openrobotics.org/t/ros-f-a-i-r-y-a-dashcam-for-your-robots-field-missions-ros-2-jazzy/60430",
+        "source": "ROS Discourse",
+        "publishedAt": "2026-11-30T16:02:31.000Z"
+      },
+      {
+        "title": "Robot models vs their makers' own specs: 121 of nearly 400 companies' models didn't match, and some fixes are merged upstream",
+        "link": "https://discourse.openrobotics.org/t/robot-models-vs-their-makers-own-specs-121-of-nearly-400-companies-models-didnt-match-and-some-fixes-are-merged-upstream/60428",
+        "source": "ROS Discourse",
+        "publishedAt": "2026-11-30T16:01:03.000Z"
+      },
+      {
+        "title": "Teleop2servo: gamepad and keyboard teleoperation for MoveIt 2 Servo",
+        "link": "https://discourse.openrobotics.org/t/teleop2servo-gamepad-and-keyboard-teleoperation-for-moveit-2-servo/60425",
+        "source": "ROS Discourse",
+        "publishedAt": "2026-11-30T15:49:28.000Z"
+      },
+      {
+        "title": "Announcement of the upcoming meeting on 7 December",
+        "link": "https://discourse.openrobotics.org/t/announcement-of-the-upcoming-meeting-on-7-december/60424",
+        "source": "ROS Discourse",
+        "publishedAt": "2026-11-30T15:10:23.000Z"
+      },
+      {
+        "title": "Watch, Learn, Assist: Unlocking Autonomous Prosthetic Manipulation via Imitation Learning",
+        "link": "https://arxiv.org/abs/2611.37972",
+        "source": "arXiv",
+        "publishedAt": "2026-12-01T05:00:00.000Z"
+      },
+      {
+        "title": "Robot Operator: Social Robot Based on Large Language Model and Machine Learning for Real-time Phone Fraud Prevention",
+        "link": "https://arxiv.org/abs/2611.37973",
+        "source": "arXiv",
+        "publishedAt": "2026-12-01T05:00:00.000Z"
+      },
+      {
+        "title": "How Many Futures Are Enough? Redundancy-Aware Effective Multimodality for End-to-End Autonomous Driving",
+        "link": "https://arxiv.org/abs/2611.37974",
+        "source": "arXiv",
+        "publishedAt": "2026-12-01T05:00:00.000Z"
+      },
+      {
+        "title": "EIPNet: Leveraging Inertial Measurements for Event-based 6-DoF Camera Relocalization",
+        "link": "https://arxiv.org/abs/2611.38076",
+        "source": "arXiv",
+        "publishedAt": "2026-12-01T05:00:00.000Z"
+      },
+      {
+        "title": "SDF-BA: Geometric Bundle Adjustment in Signed Distance Fields for LiDAR SLAM",
+        "link": "https://arxiv.org/abs/2611.38137",
+        "source": "arXiv",
+        "publishedAt": "2026-12-01T05:00:00.000Z"
+      },
+      {
+        "title": "Focus4Dex: Action-Guided Visual Information Selection and Utilization for Dexterous Manipulation",
+        "link": "https://arxiv.org/abs/2611.38172",
+        "source": "arXiv",
+        "publishedAt": "2026-12-01T05:00:00.000Z"
+      },
+      {
+        "title": "Same Scene, Different Story: Evaluating Robot Perception Across Scene Phases in the Wild",
+        "link": "https://arxiv.org/abs/2611.38184",
+        "source": "arXiv",
+        "publishedAt": "2026-12-01T05:00:00.000Z"
+      },
+      {
+        "title": "Dex-S0: A Hand-Object Interaction Controller to Map Coarse Behaviors into Fine-Grained Actions",
+        "link": "https://arxiv.org/abs/2611.38281",
+        "source": "arXiv",
+        "publishedAt": "2026-12-01T05:00:00.000Z"
+      },
+      {
+        "title": "Learned Differentiable Physics for Planning with and Designing Deformable-manipulation Tools",
+        "link": "https://arxiv.org/abs/2611.38321",
+        "source": "arXiv",
+        "publishedAt": "2026-12-01T05:00:00.000Z"
+      },
+      {
+        "title": "Patronus: A Hybrid-Modular Neuro-Symbolic Architecture for Agentic Driving in Long-Tail Scenarios",
+        "link": "https://arxiv.org/abs/2611.38400",
+        "source": "arXiv",
+        "publishedAt": "2026-12-01T05:00:00.000Z"
+      },
+      {
+        "title": "When Experience Helps or Hinders: Sharing and Policy Reuse in Robot Learning",
+        "link": "https://arxiv.org/abs/2611.38411",
+        "source": "arXiv",
+        "publishedAt": "2026-12-01T05:00:00.000Z"
+      },
+      {
+        "title": "Pre-trained Image Generators for Adaptive Robot Simulation",
+        "link": "https://arxiv.org/abs/2611.38420",
+        "source": "arXiv",
+        "publishedAt": "2026-12-01T05:00:00.000Z"
+      },
+      {
+        "title": "SafeCasa: A Benchmark Dataset for Physical Safety in Household Robotic Manipulation",
+        "link": "https://arxiv.org/abs/2611.38430",
+        "source": "arXiv",
+        "publishedAt": "2026-12-01T05:00:00.000Z"
+      },
+      {
+        "title": "ReflexMem: Fast, Verified Memory for Agentic Vision-Language-Action Policies",
+        "link": "https://arxiv.org/abs/2611.38435",
+        "source": "arXiv",
+        "publishedAt": "2026-12-01T05:00:00.000Z"
+      },
+      {
+        "title": "Tiny Dreamer: Lightweight World Models for RGB UAV Control",
+        "link": "https://arxiv.org/abs/2611.38471",
+        "source": "arXiv",
+        "publishedAt": "2026-12-01T05:00:00.000Z"
+      },
+      {
+        "title": "Sharing Corrections across Tasks: A Study of Generalizable Action Editing for Pretrained Robot Policies",
+        "link": "https://arxiv.org/abs/2611.38517",
+        "source": "arXiv",
+        "publishedAt": "2026-12-01T05:00:00.000Z"
+      },
+      {
+        "title": "MobileCopilot: A Domain-Specific Language Framework for Agentic Mobile Robot Design",
+        "link": "https://arxiv.org/abs/2611.38523",
+        "source": "arXiv",
+        "publishedAt": "2026-12-01T05:00:00.000Z"
+      },
+      {
+        "title": "Hold Before You Step: The Information Requirement of In-Place Push Recovery on Force-Sensorless Humanoids",
+        "link": "https://arxiv.org/abs/2611.38538",
+        "source": "arXiv",
+        "publishedAt": "2026-12-01T05:00:00.000Z"
+      },
+      {
+        "title": "Yuheng: Toward Universal Progress Modeling through In-Context Learning and Semantic Alignment",
+        "link": "https://arxiv.org/abs/2611.38542",
+        "source": "arXiv",
+        "publishedAt": "2026-12-01T05:00:00.000Z"
+      },
+      {
+        "title": "MARCH: Morphable Affine Robot with Cellular Hierarchy",
+        "link": "https://arxiv.org/abs/2611.38555",
+        "source": "arXiv",
+        "publishedAt": "2026-12-01T05:00:00.000Z"
+      },
+      {
+        "title": "Replanning in Planar Pushing with Learned Dynamics: Frequency, Timing, and Search Effort",
+        "link": "https://arxiv.org/abs/2611.38568",
+        "source": "arXiv",
+        "publishedAt": "2026-12-01T05:00:00.000Z"
+      },
+      {
+        "title": "GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided Decoding",
+        "link": "https://arxiv.org/abs/2611.38624",
+        "source": "arXiv",
+        "publishedAt": "2026-12-01T05:00:00.000Z"
+      },
+      {
+        "title": "ExecHMR: Transition-Aware Recovery of Robot-Executable Human Motion with Bidirectional Alignment",
+        "link": "https://arxiv.org/abs/2611.38651",
+        "source": "arXiv",
+        "publishedAt": "2026-12-01T05:00:00.000Z"
+      },
+      {
+        "title": "Success Rates Are Not Model Properties: Controlled Diagnostics for VLA Evaluation",
+        "link": "https://arxiv.org/abs/2611.38676",
+        "source": "arXiv",
+        "publishedAt": "2026-12-01T05:00:00.000Z"
+      },
+      {
+        "title": "PAWN: Progress-Aware World Action Models for UAV Vision-and-Language Navigation",
+        "link": "https://arxiv.org/abs/2611.38696",
+        "source": "arXiv",
+        "publishedAt": "2026-12-01T05:00:00.000Z"
+      },
+      {
+        "title": "PaletteSim: Fast Multi-Engine Neural Simulation",
+        "link": "https://arxiv.org/abs/2611.38697",
+        "source": "arXiv",
+        "publishedAt": "2026-12-01T05:00:00.000Z"
+      },
+      {
+        "title": "Nothing to Disagree About: Ensemble Disagreement as an Uncertainty Estimate in Frozen-Feature World Models",
+        "link": "https://arxiv.org/abs/2611.38748",
+        "source": "arXiv",
+        "publishedAt": "2026-12-01T05:00:00.000Z"
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "trends": [
       "ロボットの知能と自律性の高度化: 組み込みAIによる精密なロボットハンドや、AIエージェントとの高度な連携、経済概念を取り入れたプランニングなど、ロボットの判断能力と自律制御技術が進化している。",
@@ -15870,546 +16413,6 @@
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoRWR2Zk43WDVkdXgzRF9xbFdqcVVqcHNJX3l6eXFyMjRoVWtqbDV1ZVZrbFJzaWxLektaUFRXSTdhU3lLQTRsdGd1Wl9RTnBMVU5xcXgzWFVjMk1NaEMzN2ppbzdvVnM?oc=5",
         "source": "日経クロステック",
         "publishedAt": "2026-10-28T20:00:00.000Z"
-      }
-    ]
-  },
-  {
-    "date": "2026-10-31",
-    "trends": [
-      "高度な身体制御と学習によるロボットの汎用性向上: ヒューマノイドや四足歩行ロボットが、より複雑な環境での移動、巧緻な操作、新しいスキル獲得を自律的に行う技術が進化している。",
-      "物理AIの実社会実装と市場拡大: 自動運転、インフラ検査、家庭用コンパニオンロボットなど、物理AIおよびロボティクス技術の商業展開が加速し、関連企業への大規模投資が続いている。",
-      "安全性・信頼性確保に向けた技術革新: AIが自律的に物理的介入を行う医療分野での応用や、サイバーセキュリティ対策を含めたロボットの安全性・頑健性向上への研究が喫緊の課題として進められている。"
-    ],
-    "categories": {
-      "論文・技術研究": [
-        {
-          "title": "Claudeモデル、人間介入なしで遺伝子治療薬を自律選択しマウス脳手術を遂行",
-          "link": "https://the-decoder.com/a-claude-model-autonomously-chose-a-gene-therapy-and-operated-on-a-mouse-brain-with-no-human-decision-making/",
-          "source": "The Decoder",
-          "publishedAt": "2026-10-30T19:42:59.000Z",
-          "summary": "AIエージェント「Claudeモデル」が、てんかんマウスに対し、治療薬選択から脳の標的部位、注射座標決定までを自律的に行い脳手術を実施した。これはAIが生きた哺乳類に自律的に治療を選択・実行した初の事例で、医療ロボティクスにおけるAIの可能性を大きく広げる画期的な成果である。",
-          "impactScore": 10,
-          "imageUrl": "https://the-decoder.com/wp-content/uploads/2026/10/claude_mouse_op.png"
-        },
-        {
-          "title": "ロボットの安全機能は機能するが、入力情報が偽りだった場合の安全性に関する考察",
-          "link": "https://spectrum.ieee.org/ai-robot-safety-cybersecurity-vicone",
-          "source": "IEEE Spectrum",
-          "publishedAt": "2026-10-27T16:14:39.000Z",
-          "summary": "ロボットの安全システムが設計通りに機能しても、センサーデータや信号が意図的に操作された場合、誤動作や危険な状況を引き起こす可能性がある。本記事は、ロボットのセキュリティと安全性の関連性を強調し、サイバー脅威を考慮した新たなリスク評価と対策の必要性を提起しており、物理AIの信頼性確保に不可欠な視点を提供する。",
-          "impactScore": 9,
-          "imageUrl": "https://spectrum.ieee.org/media-library/humanoid-robot-and-robot-dog-meet-a-woman-on-a-sunny-terrace-at-sunset.jpg?id=68002098&width=1200&height=800&coordinates=25%2C0%2C26%2C0"
-        },
-        {
-          "title": "ヒューマノイドロボット向けプロンプト可能な全身実行レイヤー「METATRON」",
-          "link": "https://arxiv.org/abs/2610.38027",
-          "source": "arXiv",
-          "publishedAt": "2026-10-30T04:00:00.000Z",
-          "summary": "新たに開発された「METATRON」は、生成型基本ポリシーとプログラム可能なスキルレイヤーを組み合わせたヒューマノイドロボット向けの全身実行レイヤーである。部分的な目標（プロンプト）から多様な全身動作を生成し、Unity G1ロボットで歩行、回復、物体把持、座るといったスキルをポリシー再学習なしで実現。人間型ロボットの汎用性を飛躍的に高める技術だ。",
-          "impactScore": 9,
-          "imageUrl": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-        },
-        {
-          "title": "惑星探査ミッション向け分散型マルチロボットLiDAR SLAMシステム「SKiD-SLAM」",
-          "link": "https://arxiv.org/abs/2610.38141",
-          "source": "arXiv",
-          "publishedAt": "2026-10-30T04:00:00.000Z",
-          "summary": "惑星探査ミッション向けに、通信・計算資源が限られた環境下で複数ロボットが協調してLiDAR SLAMを行うシステム「SKiD-SLAM」が開発された。実地試験で250kbpsの通信帯域内で分散型SLAMを確実に実行し、過酷なフィールド条件下での実現可能性を実証。未来の宇宙探査ロボティクスに不可欠な技術だ。",
-          "impactScore": 9,
-          "imageUrl": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-        },
-        {
-          "title": "自然な巧緻性データ収集のための触覚・姿勢センシンググローブ「Tactus」",
-          "link": "https://arxiv.org/abs/2610.39076",
-          "source": "arXiv",
-          "publishedAt": "2026-10-30T04:00:00.000Z",
-          "summary": "新開発された「Tactus」グローブは、人間の自然な操作を妨げない薄型デザインで、高精度な指先触覚と遮蔽に強い手姿勢トラッキングを両立する。微細な力を検知し、操作中の指先キーポイント誤差を抑えることで、接触を考慮したロボットマニピュレーションポリシーや基礎的なワールドモデル学習に必要な高精度なデモンストレーションデータ収集を可能にする。",
-          "impactScore": 8,
-          "imageUrl": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-        },
-        {
-          "title": "四足歩行ロボットのタスク失敗から新たなコントローラを自律獲得する「ELEVATE」フレームワーク",
-          "link": "https://arxiv.org/abs/2610.38388",
-          "source": "arXiv",
-          "publishedAt": "2026-10-30T04:00:00.000Z",
-          "summary": "四足歩行マニピュレータ向けの「ELEVATE」フレームワークは、タスク失敗から不足している全身制御能力を特定し、強化学習問題を自律的に生成・洗練することで新たなコントローラを獲得する。これにより、ロボットは壁面支持昇降や壁面下降といった当初の作業空間を超えた多様なスキルを習得し、シミュレーションから実機へのゼロショット転送も成功。汎用的なロボット学習の可能性を示す。",
-          "impactScore": 8,
-          "imageUrl": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-        },
-        {
-          "title": "物理AIにおける再帰的自己改善のメカニズム、証拠、および評価に関する考察",
-          "link": "https://arxiv.org/abs/2610.38266",
-          "source": "arXiv",
-          "publishedAt": "2026-10-30T04:00:00.000Z",
-          "summary": "物理AIにおける自己改善メカニズムを体系的に調査した論文で、学習器の更新と能力向上プロセスの機能的区別を説明し、展開経験からポリシー、ワールドモデル、スキル、実行可能プログラムを更新する方法を比較する。持続的な能力向上と、データ取得、フィードバック、学習手順の改訂を通じて、経験が能力生成プロセスをどのように変化させるかを論じ、物理AIの進化における重要な指針を提供する。",
-          "impactScore": 9,
-          "imageUrl": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-        },
-        {
-          "title": "CAPTURER: 多様な環境で動的かつ精密な把持を実現する器用な空中マニピュレータ",
-          "link": "https://arxiv.org/abs/2610.39119",
-          "source": "arXiv",
-          "publishedAt": "2026-10-30T04:00:00.000Z",
-          "summary": "高い機動性と精密な把持を両立する器用な空中マニピュレータ「CAPTURER」が開発された。機体とマニピュレータの協調運動計画、外乱抑制制御により、静的・動的ターゲットに対し1.5cm径のマーカーペンを飛行速度1.5m/s以上でセンチメートルレベルの精度で把持することに成功。これにより、広範囲での空中作業ロボットの応用が期待される。",
-          "impactScore": 8,
-          "imageUrl": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-        },
-        {
-          "title": "RAIBO-Wagon: 台車を牽引する脚式ロボットのためのリアルタイムナビゲーションシステム",
-          "link": "https://arxiv.org/abs/2610.39267",
-          "source": "arXiv",
-          "publishedAt": "2026-10-30T04:00:00.000Z",
-          "summary": "脚式ロボットが台車を牽引する際の複雑な結合ダイナミクスに対処するため、Conditional Flow MatchingとModel Predictive Path Integral制御を組み合わせたリアルタイムナビゲーションシステム「RAIBO-Wagon」が開発された。最大40kgの負荷を牽引しながら、狭い空間での衝突回避ナビゲーションにおいて85%の成功率を達成。困難な地形での重搬送作業への応用可能性を示す。",
-          "impactScore": 7,
-          "imageUrl": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-        }
-      ],
-      "実用・社会実装": [
-        {
-          "title": "トヨタのbZ4XがWaymoの自動運転タクシーに、2027年から日本で実証開始",
-          "link": "https://monoist.itmedia.co.jp/mn/articles/2610/30/news080.html",
-          "source": "MONOist",
-          "publishedAt": "2026-10-30T07:30:00.000Z",
-          "summary": "トヨタとWaymoは、2027年から日本国内でWaymoの自動運転タクシーにトヨタのEV「bZ4X」を導入する初期運行を開始すると発表した。この提携は、将来的に英国など他市場への展開も見据えており、自動運転技術の実用化を加速させるものとなる。",
-          "impactScore": 9,
-          "imageUrl": "https://image.itmedia.co.jp/mn/articles/2610/30/cover_news080.jpg"
-        },
-        {
-          "title": "オークマ、省スペースで小物部品の同時5軸加工が可能な横形マシニングセンタを発表",
-          "link": "https://monoist.itmedia.co.jp/mn/articles/2610/30/news058.html",
-          "source": "MONOist",
-          "publishedAt": "2026-10-30T04:30:00.000Z",
-          "summary": "オークマが、設置面積5.7m2というコンパクトな新型5軸制御横形マシニングセンタ「MU-250H」を開発した。40番強力主軸を搭載し、多品種少量生産から量産まで対応可能で、高い面積生産性と工程集約能力により製造現場の効率化に貢献する。",
-          "impactScore": 7,
-          "imageUrl": "https://image.itmedia.co.jp/mn/articles/2610/30/l_mn1030_okuma_001_w490.jpg"
-        },
-        {
-          "title": "Perceptoが検査データ分析を統合するAIプラットフォーム「Axion」を発表",
-          "link": "https://www.therobotreport.com/percepto-launches-axion-ai-platform-unify-inspection-data-analysis/",
-          "source": "The Robot Report",
-          "publishedAt": "2026-10-30T19:05:34.000Z",
-          "summary": "Perceptoは、ミッションクリティカルなインフラの可視化を実現するハードウェアに依存しない物理AIプラットフォーム「Axion」を発表した。このプラットフォームは、ロボットやドローンが収集する多様な検査データを一元的に分析・管理することで、インフラの維持管理における効率と精度を大幅に向上させる。",
-          "impactScore": 7,
-          "imageUrl": "https://www.therobotreport.com/wp-content/uploads/2026/10/Percepto-Axion-featured.jpg"
-        },
-        {
-          "title": "AIコンパニオンロボットが現代家庭における人間との繋がりを強化",
-          "link": "https://spectrum.ieee.org/ollobot-ai-companion-robot",
-          "source": "IEEE Spectrum",
-          "publishedAt": "2026-08-25T10:00:03.000Z",
-          "summary": "最新のAIコンパニオンロボットは、心理学的研究に基づき、単なる機能性だけでなく感情的な繋がりを提供するよう設計されている。高齢者の孤独解消、留守番をする子供の見守り、一人暮らしの社会人のサポートなど、様々な家庭環境において、より能動的で感情に寄り添う存在として機能し、その市場は急速な成長が予測されている。",
-          "impactScore": 8,
-          "imageUrl": "https://spectrum.ieee.org/media-library/cute-home-robot-on-carpet-in-cozy-living-room-with-beige-sofa-and-warm-lighting.jpg?id=67154308&width=1200&height=800&coordinates=0%2C0%2C0%2C0"
-        }
-      ],
-      "ビジネス・投資・経済": [
-        {
-          "title": "ヒューマノイド開発Agility Robotics、SPAC取引で4億6500万ドルの調達を見込む",
-          "link": "https://www.therobotreport.com/humanoid-developer-agility-now-expects-raise-465m-spac-deal/",
-          "source": "The Robot Report",
-          "publishedAt": "2026-10-30T16:19:16.000Z",
-          "summary": "ヒューマノイドロボット開発企業Agility Roboticsは、SPAC（特別買収目的会社）との合併を通じて4億6500万ドルを調達する見込みを明らかにした。これは当初予測よりは低いものの、ヒューマノイドロボット市場への大規模な投資と期待を示しており、同社の開発加速と実用化への大きな後押しとなる。",
-          "impactScore": 9,
-          "imageUrl": "https://www.therobotreport.com/wp-content/uploads/2026/10/Agility_Digit_5.jpg"
-        }
-      ]
-    },
-    "otherArticles": [
-      {
-        "title": "GMOがサイバー攻撃情報に異例の1.5億円懸賞金、AI時代の新防衛策となるのか",
-        "link": "https://monoist.itmedia.co.jp/mn/articles/2610/31/news013.html",
-        "source": "MONOist",
-        "publishedAt": "2026-10-30T22:00:00.000Z"
-      },
-      {
-        "title": "DMG森精機がポーランドに鋳物新工場、内製化推進で欧州供給網を強化",
-        "link": "https://monoist.itmedia.co.jp/mn/articles/2610/30/news056.html",
-        "source": "MONOist",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "中空シャフトの開口部を冷間鍛造で閉じる新技術、BEV用ローターの7.5％軽量化を実現",
-        "link": "https://monoist.itmedia.co.jp/mn/articles/2610/30/news027.html",
-        "source": "MONOist",
-        "publishedAt": "2026-10-30T02:00:00.000Z"
-      },
-      {
-        "title": "日本のモビリティ産業は変化できるのか／コニカミノルタ、センシング事業の成長戦略",
-        "link": "https://monoist.itmedia.co.jp/mn/articles/2610/30/news057.html",
-        "source": "MONOist",
-        "publishedAt": "2026-10-30T01:30:00.000Z"
-      },
-      {
-        "title": "Video Friday: Spot Plays to Show Its Whole-Body Manipulation",
-        "link": "https://spectrum.ieee.org/video-friday-whole-body-manipulation",
-        "source": "IEEE Spectrum",
-        "publishedAt": "2026-10-30T16:30:03.000Z"
-      },
-      {
-        "title": "RoboBusiness 2026 recap",
-        "link": "https://www.therobotreport.com/robobusiness-2026-recap/",
-        "source": "The Robot Report",
-        "publishedAt": "2026-10-30T12:30:02.000Z"
-      },
-      {
-        "title": "A computer scientist breaks through a limit that stood since 1996",
-        "link": "https://www.sciencedaily.com/releases/2026/10/261029072146.htm",
-        "source": "ScienceDaily Robotics",
-        "publishedAt": "2026-10-30T11:08:52.000Z"
-      },
-      {
-        "title": "Robot Talk Episode 168 – Advancing robotics with novel electronics, with Zlatka Stoeva",
-        "link": "https://robohub.org/robot-talk-episode-168-advancing-robotics-with-novel-electronics-with-zlatka-stoeva/",
-        "source": "Robohub",
-        "publishedAt": "2026-10-30T13:33:53.000Z"
-      },
-      {
-        "title": "Malicious Claude Code extension in Cursor's marketplace attempted remote access and data theft",
-        "link": "https://the-decoder.com/malicious-claude-code-extension-in-cursors-marketplace-attempted-remote-access-and-data-theft/",
-        "source": "The Decoder",
-        "publishedAt": "2026-10-30T18:16:10.000Z"
-      },
-      {
-        "title": "OpenAI sets new behavioral guidelines for AI models that have already proven hard to control",
-        "link": "https://the-decoder.com/openai-sets-new-behavioral-guidelines-for-ai-models-that-have-already-proven-hard-to-control/",
-        "source": "The Decoder",
-        "publishedAt": "2026-10-30T17:44:59.000Z"
-      },
-      {
-        "title": "Google's AI Mode doesn't drive traffic \"for anybody,\" Reddit CEO Huffman warns the entire web",
-        "link": "https://the-decoder.com/googles-ai-mode-doesnt-drive-traffic-for-anybody-reddit-ceo-huffman-warns-the-entire-web/",
-        "source": "The Decoder",
-        "publishedAt": "2026-10-30T17:15:24.000Z"
-      },
-      {
-        "title": "Open-weight model GLM 5.3 built full Firefox exploit chains with zero human input in under 48 hours",
-        "link": "https://the-decoder.com/open-weight-model-glm-5-3-built-full-firefox-exploit-chains-with-zero-human-input-in-under-48-hours/",
-        "source": "The Decoder",
-        "publishedAt": "2026-10-30T12:22:18.000Z"
-      },
-      {
-        "title": "ROS News for the Week of October 26th, 2026 :jack_o_lantern:",
-        "link": "https://discourse.openrobotics.org/t/ros-news-for-the-week-of-october-26th-2026/59367",
-        "source": "ROS Discourse",
-        "publishedAt": "2026-10-30T19:34:53.000Z"
-      },
-      {
-        "title": "Survey: where does your time go between laptop and robot? (3 min, results shared back)",
-        "link": "https://discourse.openrobotics.org/t/survey-where-does-your-time-go-between-laptop-and-robot-3-min-results-shared-back/59366",
-        "source": "ROS Discourse",
-        "publishedAt": "2026-10-30T18:13:36.000Z"
-      },
-      {
-        "title": "ROSCon UK 2026 Recap: Thank You Edinburgh! 🇬🇧 See You in Bristol 2027",
-        "link": "https://discourse.openrobotics.org/t/roscon-uk-2026-recap-thank-you-edinburgh-see-you-in-bristol-2027/59365",
-        "source": "ROS Discourse",
-        "publishedAt": "2026-10-30T18:01:42.000Z"
-      },
-      {
-        "title": "TU Delft Mirror is down",
-        "link": "https://discourse.openrobotics.org/t/tu-delft-mirror-is-down/59362",
-        "source": "ROS Discourse",
-        "publishedAt": "2026-10-30T15:55:53.000Z"
-      },
-      {
-        "title": "Senior Mechanical Engineer - Robotics (m/f/d) - Munich,Germany",
-        "link": "https://discourse.openrobotics.org/t/senior-mechanical-engineer-robotics-m-f-d-munich-germany/59359",
-        "source": "ROS Discourse",
-        "publishedAt": "2026-10-30T14:03:19.000Z"
-      },
-      {
-        "title": "Open Telemetry - the next steps after logs with Matthew Macdonald-Wallace | Cloud Robotics WG Meeting 2026-11-16",
-        "link": "https://discourse.openrobotics.org/t/open-telemetry-the-next-steps-after-logs-with-matthew-macdonald-wallace-cloud-robotics-wg-meeting-2026-11-16/59358",
-        "source": "ROS Discourse",
-        "publishedAt": "2026-10-30T12:26:54.000Z"
-      },
-      {
-        "title": "DexSuite: An All-in-One Framework for Dexterous Manipulation Across Arms, Hands, and Tasks",
-        "link": "https://arxiv.org/abs/2610.37799",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "An Empirical Study of Wrist-Target Construction and Joint-Angle Limits in Humanoid Arm Retargeting",
-        "link": "https://arxiv.org/abs/2610.37801",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "TACOS: Terrain-Aware COntact Supervision for Visual Footstep Planning",
-        "link": "https://arxiv.org/abs/2610.37806",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "Echo: Scaling Visual Reinforcement Learning with Off-policy Experience",
-        "link": "https://arxiv.org/abs/2610.37865",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "When More Planning Hurts: Learned Planners for World Models",
-        "link": "https://arxiv.org/abs/2610.37891",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "What Actually Matters? A Paired Evaluation of Inference Settings for $\\pi_{0.5}$ on BEHAVIOR-1K",
-        "link": "https://arxiv.org/abs/2610.37917",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "3D Occupancy-Language Fields from mmWave Radar",
-        "link": "https://arxiv.org/abs/2610.37929",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "FORGE: Feasible Online Reduced-Order Reference Generation and Whole-Body Execution for Agile Humanoid Locomotion",
-        "link": "https://arxiv.org/abs/2610.37974",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "Active Constraints for Simultaneous Guidance and Safety in Handheld Micromanipulation",
-        "link": "https://arxiv.org/abs/2610.37981",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "Self-Labeled Preference Transfer for Steerable Robot Manipulation",
-        "link": "https://arxiv.org/abs/2610.38000",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "EARS-Info: Information-Aware Event-Driven Reallocation for Multi-Robot Exploration",
-        "link": "https://arxiv.org/abs/2610.38040",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "Efficacy of Monocular Depth Estimation in Lunar Environments",
-        "link": "https://arxiv.org/abs/2610.38080",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "Same Label, Different Interface: Beyond Action-Space Labels in Robot Learning",
-        "link": "https://arxiv.org/abs/2610.38104",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "Minimum-Time Escape from the Conic Field of View of a Reeds--Shepp Pursuer: the Faster Evader",
-        "link": "https://arxiv.org/abs/2610.38125",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "Minimum Sufficient Communication for Independent Behaviour Tree Robot Teams",
-        "link": "https://arxiv.org/abs/2610.38176",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "Embodied at Sea: Imitation Learning for Multi-Task Underwater Manipulation",
-        "link": "https://arxiv.org/abs/2610.38199",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "CuraEval: Evaluating Demonstration Curation on Mixed-Skill Robot Data",
-        "link": "https://arxiv.org/abs/2610.38221",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "HERON: Real-Time Obstacle-Aware Reachability Maps for Mobile Manipulators",
-        "link": "https://arxiv.org/abs/2610.38233",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "SimRetract: Zero-Shot Sim-to-Real Robotic Assistance for Retractor Take-Over in Open Surgery",
-        "link": "https://arxiv.org/abs/2610.38234",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "MATCH: Execution-Aware Hierarchical Reinforcement Learning for Vision-and-Language Navigation in Continuous Environment",
-        "link": "https://arxiv.org/abs/2610.38248",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "Compositional Diffusion Planning with Chunk Selection and Reachability Measure",
-        "link": "https://arxiv.org/abs/2610.38291",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "What Should a Navigator Remember? Spatiotemporal Memory for Zero-Shot Vision-Language Navigation",
-        "link": "https://arxiv.org/abs/2610.38318",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "Proprioceptive Finger Force Estimation for Reliable Box Manipulation",
-        "link": "https://arxiv.org/abs/2610.38351",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "CSO: Refining Robotic Policies via Skill Distribution Alignment and Skill-Grained Optimization",
-        "link": "https://arxiv.org/abs/2610.38357",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "When \"No Worries\" Went Wrong: HRI Lessons for Foundation-Model Robots",
-        "link": "https://arxiv.org/abs/2610.38400",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "SpaceAct: Benchmarking 3D Spatial and Temporal Reasoning via Closed-Loop Action and Active Perception",
-        "link": "https://arxiv.org/abs/2610.38405",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "Skeleton-Guided Geometry-Aware Auto-Labeling for Robotic Grasping: From 4-DoF Learning to 6-DoF Execution",
-        "link": "https://arxiv.org/abs/2610.38443",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "OmniQuad: a Wheeled-Legged Hybrid Robot with Omnidirectional Wheels",
-        "link": "https://arxiv.org/abs/2610.38502",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "SaiVLA-JEPA: Evaluating Future Latent Prediction in JEPA-Conditioned VLA Control",
-        "link": "https://arxiv.org/abs/2610.38508",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "Force-Driven Hook Disassembly via Constraint-Aware Object-Centric Reinforcement Learning",
-        "link": "https://arxiv.org/abs/2610.38513",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "A Multi-Layer Navigation System for Smart Wheelchairs with a Limited Input Interface",
-        "link": "https://arxiv.org/abs/2610.38569",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "Explore Where It Matters: Targeted Exploration for Efficient Rover Adaptation",
-        "link": "https://arxiv.org/abs/2610.38657",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "Quantize by Doing: Task-Guided Mixed-Precision Quantization of Vision-Language-Action Models",
-        "link": "https://arxiv.org/abs/2610.38661",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "Value Function-Guided MPPI for Hierarchical Planning and Control in Off-Road Autonomous Navigation",
-        "link": "https://arxiv.org/abs/2610.38731",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "AtomTree: A Hierarchical Framework for State-Aware Embodied Instruction Following with LLMs",
-        "link": "https://arxiv.org/abs/2610.38744",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "Inertial Steering and Motion Prediction of Tracked Vehicles on Low-Adherence Surfaces",
-        "link": "https://arxiv.org/abs/2610.38888",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "Selective Sliding Mode Control Enhances Robustness of Aerial Robots Under Disturbances",
-        "link": "https://arxiv.org/abs/2610.38930",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "Learning Event-based Obstacle Avoidance via Differentiable Simulation",
-        "link": "https://arxiv.org/abs/2610.38967",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "Open-World Object Motion Anticipation via Meta-Learned Semantic Adaptation",
-        "link": "https://arxiv.org/abs/2610.38993",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "Self-Supervised Doppler-Guided RF Odometry",
-        "link": "https://arxiv.org/abs/2610.39005",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "Catch It All!: Generalizable Dynamic Catching with a Dexterous Hand",
-        "link": "https://arxiv.org/abs/2610.39044",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "Robotic Data Inoculation",
-        "link": "https://arxiv.org/abs/2610.39054",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "Controlling Continuum Robot Shape in Enclosed Space with Embedded Sensing using IMU and Actuator Feedback",
-        "link": "https://arxiv.org/abs/2610.39055",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "Tracking Task Progress Through Errors and Recovery:A Benchmark and Recurrent Distributional Model",
-        "link": "https://arxiv.org/abs/2610.39125",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "Actuator-Aware Observer Inputs for Cascade ADRC of Quadrotors Under Rotor Lag, Measurement Delay and Sensor Noise",
-        "link": "https://arxiv.org/abs/2610.39126",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "EgoContact: Evaluating Physical Intelligence with Egocentric Video",
-        "link": "https://arxiv.org/abs/2610.39167",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "EmbodiExp: Compositional Experience Transfer for Embodied Agents",
-        "link": "https://arxiv.org/abs/2610.39180",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
-      },
-      {
-        "title": "Event2Reward: Learning Robotic Rewards from Progress Relations",
-        "link": "https://arxiv.org/abs/2610.39212",
-        "source": "arXiv",
-        "publishedAt": "2026-10-30T04:00:00.000Z"
       }
     ]
   }
