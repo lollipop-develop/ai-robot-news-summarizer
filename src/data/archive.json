@@ -1,5 +1,536 @@
 [
   {
+    "date": "2026-12-03",
+    "trends": [
+      "ロボットの器用な把持・マニピュレーションを強化するため、触覚フィードバックと視覚情報を統合したVLA（Vision-Language-Action）モデルのオープンソース化や新アーキテクチャの研究が加速している。",
+      "シミュレーションから現実世界への適応（Sim-to-Real）や、AIエージェントを活用したタスクおよびモーションプランニング（TAMP）の効率化に関する学術論文の発表が相次いでいる。",
+      "ヒューマノイドおよび産業用ロボット向けのアクチュエータ開発や、汎用的なモビリティ確保に向けたハードウェア・制御技術の商用化・実証実験が活発化している。"
+    ],
+    "categories": {
+      "論文・技術研究": [
+        {
+          "title": "触覚をアクションターゲットに統合した「TAS」による複雑なロボットマニピュレーションの向上",
+          "link": "https://arxiv.org/abs/2612.00125",
+          "source": "arXiv",
+          "publishedAt": "2026-12-02T05:00:00.000Z",
+          "summary": "パッシブツールと多関節ツールの双方に対応する統一されたセンサー付きエンドエフェクタインターフェースを提案している。触覚信号をアクションターゲットの一部として扱い、将来の姿勢と触覚軌跡を共同予測することで、接触を伴う長期タスクの成功率を大幅に向上させた。",
+          "impactScore": 9,
+          "imageUrl": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+        },
+        {
+          "title": "ヒューマノイドロボットにおける結合負荷の適応型全身制御に向けた研究",
+          "link": "https://arxiv.org/abs/2612.00188",
+          "source": "arXiv",
+          "publishedAt": "2026-12-02T05:00:00.000Z",
+          "summary": "ヒューマノイドが台車やトロリーなどの物体を把持・牽引しながら歩行する際の制御手法をシミュレーションで研究している。把持姿勢による動作制限や外乱に対するロバスト性を高めるため、ドラッグ負荷を考慮したトレーニング手法の有効性を実証した。",
+          "impactScore": 8,
+          "imageUrl": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+        },
+        {
+          "title": "非凸軌道最適化のための有限時間熱流統合「FLINT」",
+          "link": "https://arxiv.org/abs/2612.00757",
+          "source": "arXiv",
+          "publishedAt": "2026-12-02T05:00:00.000Z",
+          "summary": "衝突や接触制約を伴う動的なロボット動作の軌道最適化を数ミリ秒単位で計算するフレームワーク「FLINT」を提案している。アームやヒューマノイドにおいて、従来のオプティマイザーと比較して1〜4桁高速な計算と高い成功率を両立させた。",
+          "impactScore": 9,
+          "imageUrl": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+        },
+        {
+          "title": "マルチフィンガー触覚の自己接触減衰を予測学習する「M-TaSA」",
+          "link": "https://arxiv.org/abs/2612.00827",
+          "source": "arXiv",
+          "publishedAt": "2026-12-02T05:00:00.000Z",
+          "summary": "16自由度の多指ハンドを用い、自身の指同士の接触（自己接触）と対象物との接触を分離して学習する「M-TaSA」を提案している。自己接触の予測を組み込むことで、器用な多指把持とマニピュレーションの成功率が大幅に向上することを示した。",
+          "impactScore": 8,
+          "imageUrl": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+        },
+        {
+          "title": "野外における知覚的全身ロコ・マニピュレーションの実現",
+          "link": "https://arxiv.org/abs/2612.00607",
+          "source": "arXiv",
+          "publishedAt": "2026-12-02T05:00:00.000Z",
+          "summary": "不整地での歩行と高精度なエンドエフェクタの軌道追従を統合した知覚的全身制御ポリシーを提案している。階段の昇降や重いバルブの操作など、様々な環境下での高精度かつ高出力なタスク遂行能力を実証した。",
+          "impactScore": 9,
+          "imageUrl": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+        }
+      ],
+      "実用・社会実装": [
+        {
+          "title": "日本精工がヒューマノイド用アクチュエータ拡充、QDD方式も新開発",
+          "link": "https://monoist.itmedia.co.jp/mn/articles/2612/02/news068.html",
+          "source": "MONOist",
+          "publishedAt": "2026-12-02T05:30:00.000Z",
+          "summary": "日本精工はヒューマノイドロボット向けのロータリーおよびリニアアクチュエータのサイズ展開を拡充し、新たにQDD方式の製品を開発した。2027年度までの市場投入を目指し、ロボットの運動性能向上に貢献する。",
+          "impactScore": 8,
+          "imageUrl": "https://image.itmedia.co.jp/mn/articles/2612/02/l_mn1202_nsk_001.jpg"
+        },
+        {
+          "title": "スズキが電動車いす50年の知見を凝縮した多目的電動台車「MITRA」を発表",
+          "link": "https://monoist.itmedia.co.jp/mn/articles/2612/02/news053.html",
+          "source": "MONOist",
+          "publishedAt": "2026-12-01T22:00:00.000Z",
+          "summary": "スズキは新事業として多目的電動台車「MITRA」を発表し、2027年2月に出荷を開始する。長年の電動車いす開発で培った技術をロボットの足回りに応用し、現場の自動化と効率化を支援する。",
+          "impactScore": 8,
+          "imageUrl": "https://image.itmedia.co.jp/mn/articles/2612/02/cover_news053.jpg"
+        },
+        {
+          "title": "Proceptionが手先の器用さを重視した研究用ロボット「Pro-1」を発表",
+          "link": "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/",
+          "source": "The Robot Report",
+          "publishedAt": "2026-12-01T17:08:29.000Z",
+          "summary": "Proceptionは、腱駆動による器用なハンド、触覚センシング、人間によるデモデータを組み合わせた6万5000ドルの研究用ロボット「Pro-1」を発表した。両手を使った複雑なマニピュレーション研究を加速させる。",
+          "impactScore": 8,
+          "imageUrl": "https://www.therobotreport.com/wp-content/uploads/2026/12/qjh4Z6mtW3LOyk3b.mp4"
+        }
+      ],
+      "ビジネス・投資・経済": [
+        {
+          "title": "日立製作所、社会インフラのフィジカルAI最適化に向け3社統合の新会社を設立へ",
+          "link": "https://monoist.itmedia.co.jp/mn/articles/2612/02/news060.html",
+          "source": "MONOist",
+          "publishedAt": "2026-12-02T07:00:00.000Z",
+          "summary": "日立製作所はグループ3社を統合し、新会社「株式会社日立アーバンイノベーション」を2027年4月に発足すると発表した。フィジカルAIを活用した社会インフラ施設の最適化と運営効率化を推進する。",
+          "impactScore": 8,
+          "imageUrl": "https://image.itmedia.co.jp/images/logo/1200x630_500x500_mn.gif"
+        },
+        {
+          "title": "コグネックス、インテルからスピンアウトしたRealSenseを5億ドルで買収",
+          "link": "https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/",
+          "source": "The Robot Report",
+          "publishedAt": "2026-12-02T13:00:33.000Z",
+          "summary": "インテルからスピンアウトして17か月未満のRealSenseが、コグネックスによる5億ドルの買収合意に至った。IPOに向け準備を進めていた同社の今後の動向が注目される。",
+          "impactScore": 7,
+          "imageUrl": "https://www.therobotreport.com/wp-content/uploads/2026/12/AI-vision-and-robotics-image.jpg"
+        },
+        {
+          "title": "ロボットベンチャーのEnchanted Toolsが清算手続きへ、買収先を探索",
+          "link": "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/",
+          "source": "The Robot Report",
+          "publishedAt": "2026-12-02T17:34:07.000Z",
+          "summary": "資金調達ラウンドの閉鎖に失敗したEnchanted Toolsが清算手続きに入り、12月11日を期限として買収先を求めている。12月中旬まで事業運営は継続される予定。",
+          "impactScore": 7,
+          "imageUrl": "https://www.therobotreport.com/wp-content/uploads/2026/12/1181176-mirokai-experience.jpg"
+        }
+      ]
+    },
+    "otherArticles": [
+      {
+        "title": "3Dプリンタ製の総入れ歯、2年間の臨床成績で高い継続率を確認",
+        "link": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news041.html",
+        "source": "MONOist",
+        "publishedAt": "2026-12-02T06:00:00.000Z"
+      },
+      {
+        "title": "NGKが2065億円投資、半導体製造装置向け部材の生産能力7割増へ",
+        "link": "https://monoist.itmedia.co.jp/mn/articles/2612/02/news047.html",
+        "source": "MONOist",
+        "publishedAt": "2026-12-02T05:00:00.000Z"
+      },
+      {
+        "title": "現場の3Dデータとデジタルツインをつなぎ、フィジカルAI導入へ",
+        "link": "https://monoist.itmedia.co.jp/mn/articles/2612/02/news023.html",
+        "source": "MONOist",
+        "publishedAt": "2026-12-02T04:00:00.000Z"
+      },
+      {
+        "title": "ホンダ渾身の新型「アヴァンシア」は日本で売れるのか",
+        "link": "https://monoist.itmedia.co.jp/mn/articles/2612/02/news058.html",
+        "source": "MONOist",
+        "publishedAt": "2026-12-02T03:00:00.000Z"
+      },
+      {
+        "title": "東大・國吉氏が語る次世代ロボット開発の鍵／スズキの多目的電動台車「MITRA」",
+        "link": "https://monoist.itmedia.co.jp/mn/articles/2612/02/news062.html",
+        "source": "MONOist",
+        "publishedAt": "2026-12-02T01:30:00.000Z"
+      },
+      {
+        "title": "【レベル18】オリジナルのスマホスタンドを実体化せよ！",
+        "link": "https://monoist.itmedia.co.jp/mn/articles/2612/02/news008.html",
+        "source": "MONOist",
+        "publishedAt": "2026-12-02T00:00:00.000Z"
+      },
+      {
+        "title": "AIに「人間性」や「道徳」は宿るか、東大・國吉氏が語るフィジカルAIの未来",
+        "link": "https://monoist.itmedia.co.jp/mn/articles/2612/02/news004.html",
+        "source": "MONOist",
+        "publishedAt": "2026-12-01T23:00:00.000Z"
+      },
+      {
+        "title": "アルテラが最新FPGA「Agilex 2X」を投入、AIエージェントで設計期間を半減",
+        "link": "https://monoist.itmedia.co.jp/mn/articles/2612/02/news059.html",
+        "source": "MONOist",
+        "publishedAt": "2026-12-01T22:30:00.000Z"
+      },
+      {
+        "title": "AWSが掲げる日本の半導体業界向け戦略とは何か　設計者とAIの協調で業界を支援",
+        "link": "https://monoist.itmedia.co.jp/mn/articles/2612/02/news044.html",
+        "source": "MONOist",
+        "publishedAt": "2026-12-01T21:30:00.000Z"
+      },
+      {
+        "title": "新興化学物質としてのPFAS",
+        "link": "https://monoist.itmedia.co.jp/mn/articles/2612/02/news014.html",
+        "source": "MONOist",
+        "publishedAt": "2026-12-01T21:00:00.000Z"
+      },
+      {
+        "title": "Video Friday: Spot Plays to Show Its Whole-Body Manipulation",
+        "link": "https://spectrum.ieee.org/video-friday-whole-body-manipulation",
+        "source": "IEEE Spectrum",
+        "publishedAt": "2026-10-30T16:30:03.000Z"
+      },
+      {
+        "title": "Your Robot’s Safety Functions Already Work. What If the Input Lies?",
+        "link": "https://spectrum.ieee.org/ai-robot-safety-cybersecurity-vicone",
+        "source": "IEEE Spectrum",
+        "publishedAt": "2026-10-27T16:14:39.000Z"
+      },
+      {
+        "title": "Top 10 robotics stories of November 2026",
+        "link": "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
+        "source": "The Robot Report",
+        "publishedAt": "2026-12-01T19:59:21.000Z"
+      },
+      {
+        "title": "A tiny electronic device that learns like the brain could transform AI",
+        "link": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
+        "source": "ScienceDaily Robotics",
+        "publishedAt": "2026-12-01T12:25:47.000Z"
+      },
+      {
+        "title": "AI reveals why deadly brain cancer may be so difficult to stop",
+        "link": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm",
+        "source": "ScienceDaily Robotics",
+        "publishedAt": "2026-12-02T12:25:20.000Z"
+      },
+      {
+        "title": "A computer scientist breaks through a limit that stood since 1996",
+        "link": "https://www.sciencedaily.com/releases/2026/10/261029072146.htm",
+        "source": "ScienceDaily Robotics",
+        "publishedAt": "2026-10-30T11:08:52.000Z"
+      },
+      {
+        "title": "Don’t fear, the machine ethicists are here: Formal Ethical Agents and Robots tutorial",
+        "link": "https://robohub.org/dont-fear-the-machine-ethicists-are-here-formal-ethical-agents-and-robots-tutorial/",
+        "source": "Robohub",
+        "publishedAt": "2026-12-01T14:08:36.000Z"
+      },
+      {
+        "title": "Robot Talk Episode 168 – Advancing robotics with novel electronics, with Zlatka Stoeva",
+        "link": "https://robohub.org/robot-talk-episode-168-advancing-robotics-with-novel-electronics-with-zlatka-stoeva/",
+        "source": "Robohub",
+        "publishedAt": "2026-10-30T13:33:53.000Z"
+      },
+      {
+        "title": "US security hacker George Hotz says AI is now smarter than he is and won't lose that lead anytime soon",
+        "link": "https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-02T15:01:49.000Z"
+      },
+      {
+        "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
+        "link": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-02T14:43:22.000Z"
+      },
+      {
+        "title": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
+        "link": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-02T12:59:04.000Z"
+      },
+      {
+        "title": "Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout",
+        "link": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-02T12:43:38.000Z"
+      },
+      {
+        "title": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment",
+        "link": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-02T12:42:42.000Z"
+      },
+      {
+        "title": "Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028",
+        "link": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-02T12:41:00.000Z"
+      },
+      {
+        "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
+        "link": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-01T21:12:55.000Z"
+      },
+      {
+        "title": "Google is finally showing website owners how much traffic AI-powered search actually sends them",
+        "link": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-01T20:36:00.000Z"
+      },
+      {
+        "title": "Amazon pitches open-weight model Ergo against China's top AI, but restricts resellers above $20 million",
+        "link": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-01T20:34:41.000Z"
+      },
+      {
+        "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards",
+        "link": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-01T19:57:20.000Z"
+      },
+      {
+        "title": "Forgis x NVIDIA Physical AI Hackathon (Zurich, 11–13 Dec)",
+        "link": "https://discourse.openrobotics.org/t/forgis-x-nvidia-physical-ai-hackathon-zurich-11-13-dec/60508",
+        "source": "ROS Discourse",
+        "publishedAt": "2026-12-02T17:25:43.000Z"
+      },
+      {
+        "title": "ROS PMC Minutes for December 1, 2026",
+        "link": "https://discourse.openrobotics.org/t/ros-pmc-minutes-for-december-1-2026/60504",
+        "source": "ROS Discourse",
+        "publishedAt": "2026-12-02T16:14:57.000Z"
+      },
+      {
+        "title": "Step-Scope: an open-source smart insole for live plantar-pressure gait analysis in ROS 2 Jazzy",
+        "link": "https://discourse.openrobotics.org/t/step-scope-an-open-source-smart-insole-for-live-plantar-pressure-gait-analysis-in-ros-2-jazzy/60503",
+        "source": "ROS Discourse",
+        "publishedAt": "2026-12-02T14:11:30.000Z"
+      },
+      {
+        "title": "Founding Hardware Engineer - Infi Robotics (San Francisco, CA, On-site)",
+        "link": "https://discourse.openrobotics.org/t/founding-hardware-engineer-infi-robotics-san-francisco-ca-on-site/60493",
+        "source": "ROS Discourse",
+        "publishedAt": "2026-12-02T06:08:06.000Z"
+      },
+      {
+        "title": "Gazebo PMC Meeting Minutes 2026-11-30",
+        "link": "https://discourse.openrobotics.org/t/gazebo-pmc-meeting-minutes-2026-11-30/60484",
+        "source": "ROS Discourse",
+        "publishedAt": "2026-12-02T00:41:09.000Z"
+      },
+      {
+        "title": "This Week at Open Robotics Headquarters (2026-12-01)",
+        "link": "https://discourse.openrobotics.org/t/this-week-at-open-robotics-headquarters-2026-12-01/60481",
+        "source": "ROS Discourse",
+        "publishedAt": "2026-12-01T20:19:51.000Z"
+      },
+      {
+        "title": "Community Meeting #68 - December 7, 2026 @ 4pm UTC",
+        "link": "https://discourse.openrobotics.org/t/community-meeting-68-december-7-2026-4pm-utc/60480",
+        "source": "ROS Discourse",
+        "publishedAt": "2026-12-01T18:23:05.000Z"
+      },
+      {
+        "title": "Preparing for Lyrical Sync 2026-12-03",
+        "link": "https://discourse.openrobotics.org/t/preparing-for-lyrical-sync-2026-12-03/60475",
+        "source": "ROS Discourse",
+        "publishedAt": "2026-12-01T16:39:52.000Z"
+      },
+      {
+        "title": "Support Open Source this Holiday Season!",
+        "link": "https://discourse.openrobotics.org/t/support-open-source-this-holiday-season/60474",
+        "source": "ROS Discourse",
+        "publishedAt": "2026-12-01T16:37:53.000Z"
+      },
+      {
+        "title": "Kilted Kaiju Officially End-of-Life + Swag Sale",
+        "link": "https://discourse.openrobotics.org/t/kilted-kaiju-officially-end-of-life-swag-sale/60473",
+        "source": "ROS Discourse",
+        "publishedAt": "2026-12-01T15:56:21.000Z"
+      },
+      {
+        "title": "Foxy documentation is still accessible as \"latest\"",
+        "link": "https://discourse.openrobotics.org/t/foxy-documentation-is-still-accessible-as-latest/60471",
+        "source": "ROS Discourse",
+        "publishedAt": "2026-12-01T15:45:20.000Z"
+      },
+      {
+        "title": "UTXR: Native XR app for teleop, control, and body retargeting — Quest and PICO APKs available",
+        "link": "https://discourse.openrobotics.org/t/utxr-native-xr-app-for-teleop-control-and-body-retargeting-quest-and-pico-apks-available/60470",
+        "source": "ROS Discourse",
+        "publishedAt": "2026-12-01T15:20:29.000Z"
+      },
+      {
+        "title": "pnc-diag-mcp: small offline Python tool for inspecting ROS 2 MCAP/DB3 bags without a ROS install",
+        "link": "https://discourse.openrobotics.org/t/pnc-diag-mcp-small-offline-python-tool-for-inspecting-ros-2-mcap-db3-bags-without-a-ros-install/60469",
+        "source": "ROS Discourse",
+        "publishedAt": "2026-12-01T15:09:48.000Z"
+      },
+      {
+        "title": "embodied.guide: Independent, source-linked spec catalogue of 1,016 robots, hands, AI models & teleop devices",
+        "link": "https://discourse.openrobotics.org/t/embodied-guide-independent-source-linked-spec-catalogue-of-1-016-robots-hands-ai-models-teleop-devices/60467",
+        "source": "ROS Discourse",
+        "publishedAt": "2026-12-01T15:03:02.000Z"
+      },
+      {
+        "title": "Beware not all Ouster Rev 8 are with color sensing!",
+        "link": "https://discourse.openrobotics.org/t/beware-not-all-ouster-rev-8-are-with-color-sensing/60445",
+        "source": "ROS Discourse",
+        "publishedAt": "2026-12-01T01:46:26.000Z"
+      },
+      {
+        "title": "Neuro-Symbolic Robotics: Capabilities, Limitations, and Challenges",
+        "link": "https://arxiv.org/abs/2612.00082",
+        "source": "arXiv",
+        "publishedAt": "2026-12-02T05:00:00.000Z"
+      },
+      {
+        "title": "ARISE: Augmented-Reality Intervention with Action Preview and Spatial Editing for Robot Policy Adaptation",
+        "link": "https://arxiv.org/abs/2612.00146",
+        "source": "arXiv",
+        "publishedAt": "2026-12-02T05:00:00.000Z"
+      },
+      {
+        "title": "A Miniature Hybrid-Actuated Soft Manipulator with FBG-Based Shape Sensing for Confined Medical Procedures",
+        "link": "https://arxiv.org/abs/2612.00278",
+        "source": "arXiv",
+        "publishedAt": "2026-12-02T05:00:00.000Z"
+      },
+      {
+        "title": "Proxy2Policy: From a Single Image to Robot Policies via a Proxy Scene",
+        "link": "https://arxiv.org/abs/2612.00289",
+        "source": "arXiv",
+        "publishedAt": "2026-12-02T05:00:00.000Z"
+      },
+      {
+        "title": "Characterization and Modeling of Tire Compliance Effects on the Heading Error of Heavy Skid-Steer Robots Turning in Place",
+        "link": "https://arxiv.org/abs/2612.00362",
+        "source": "arXiv",
+        "publishedAt": "2026-12-02T05:00:00.000Z"
+      },
+      {
+        "title": "iCub-LeRobot: A VR Teleoperation Framework for Scalable VLA Dataset Generation",
+        "link": "https://arxiv.org/abs/2612.00389",
+        "source": "arXiv",
+        "publishedAt": "2026-12-02T05:00:00.000Z"
+      },
+      {
+        "title": "Tactile-Based Robotic Object Manipulation: From Contact Perception and Sensorimotor Learning to Embodied Tactile Intelligence",
+        "link": "https://arxiv.org/abs/2612.00432",
+        "source": "arXiv",
+        "publishedAt": "2026-12-02T05:00:00.000Z"
+      },
+      {
+        "title": "AdjointMimic: Hybrid Physics-Neural Adjoints for Generalizable Musculoskeletal Motion Imitation",
+        "link": "https://arxiv.org/abs/2612.00517",
+        "source": "arXiv",
+        "publishedAt": "2026-12-02T05:00:00.000Z"
+      },
+      {
+        "title": "MIKU: Training-Free Adaptation of Vision-Language-Action Models via Retrieval-Augmented Flow Steering",
+        "link": "https://arxiv.org/abs/2612.00519",
+        "source": "arXiv",
+        "publishedAt": "2026-12-02T05:00:00.000Z"
+      },
+      {
+        "title": "Plan2Pose: Prescient Downward Refinement of Symbolic Plans over Long Horizons",
+        "link": "https://arxiv.org/abs/2612.00532",
+        "source": "arXiv",
+        "publishedAt": "2026-12-02T05:00:00.000Z"
+      },
+      {
+        "title": "Plausible Is Not Executable: What Text-to-Motion Metrics Miss on a Simulated Humanoid Robot",
+        "link": "https://arxiv.org/abs/2612.00551",
+        "source": "arXiv",
+        "publishedAt": "2026-12-02T05:00:00.000Z"
+      },
+      {
+        "title": "Physical AI through Touch: From Embodied Perception and Learning to Foundation and World Models for Robotic Manipulation",
+        "link": "https://arxiv.org/abs/2612.00636",
+        "source": "arXiv",
+        "publishedAt": "2026-12-02T05:00:00.000Z"
+      },
+      {
+        "title": "Reciprocal World-Action Pretraining for Action-Only Control Across Embodiments",
+        "link": "https://arxiv.org/abs/2612.00657",
+        "source": "arXiv",
+        "publishedAt": "2026-12-02T05:00:00.000Z"
+      },
+      {
+        "title": "From Sim to Real and Back: A Physics Simulator for FIRST Tech Challenge",
+        "link": "https://arxiv.org/abs/2612.00691",
+        "source": "arXiv",
+        "publishedAt": "2026-12-02T05:00:00.000Z"
+      },
+      {
+        "title": "Same Goal, Wrong Plan-Goal-Image Attacks on World-Model Planning",
+        "link": "https://arxiv.org/abs/2612.00695",
+        "source": "arXiv",
+        "publishedAt": "2026-12-02T05:00:00.000Z"
+      },
+      {
+        "title": "ReKAP: Residual Koopman Adaptation of Pretrained World Models",
+        "link": "https://arxiv.org/abs/2612.00711",
+        "source": "arXiv",
+        "publishedAt": "2026-12-02T05:00:00.000Z"
+      },
+      {
+        "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
+        "link": "https://arxiv.org/abs/2612.00725",
+        "source": "arXiv",
+        "publishedAt": "2026-12-02T05:00:00.000Z"
+      },
+      {
+        "title": "Rest-to-rest time-optimal trajectories for differential drive vehicles with bounded wheel accelerations: finite switching, switch patterns and a numerical synthesis",
+        "link": "https://arxiv.org/abs/2612.00726",
+        "source": "arXiv",
+        "publishedAt": "2026-12-02T05:00:00.000Z"
+      },
+      {
+        "title": "CoIntent: A Mixture of Intent-Skill Experts for Vision-Language Robotic Manipulation",
+        "link": "https://arxiv.org/abs/2612.00805",
+        "source": "arXiv",
+        "publishedAt": "2026-12-02T05:00:00.000Z"
+      },
+      {
+        "title": "ORCAs: Orchestrated Coding Agents for Scalable Demonstration Generation via Planning Program Synthesis",
+        "link": "https://arxiv.org/abs/2612.00846",
+        "source": "arXiv",
+        "publishedAt": "2026-12-02T05:00:00.000Z"
+      },
+      {
+        "title": "PARSEC: An Agentic Harness for Air Traffic Control",
+        "link": "https://arxiv.org/abs/2612.00879",
+        "source": "arXiv",
+        "publishedAt": "2026-12-02T05:00:00.000Z"
+      },
+      {
+        "title": "Long-Horizon Online Planning via Temporal Hierarchical Diffusion",
+        "link": "https://arxiv.org/abs/2612.00910",
+        "source": "arXiv",
+        "publishedAt": "2026-12-02T05:00:00.000Z"
+      },
+      {
+        "title": "DexLaWAM: Geometry-Grounded Latent World Action Model for Dexterous Manipulation",
+        "link": "https://arxiv.org/abs/2612.00916",
+        "source": "arXiv",
+        "publishedAt": "2026-12-02T05:00:00.000Z"
+      },
+      {
+        "title": "TickTac: Long-Context Tactile Diffusion Policy",
+        "link": "https://arxiv.org/abs/2612.00926",
+        "source": "arXiv",
+        "publishedAt": "2026-12-02T05:00:00.000Z"
+      },
+      {
+        "title": "RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?",
+        "link": "https://arxiv.org/abs/2612.00957",
+        "source": "arXiv",
+        "publishedAt": "2026-12-02T05:00:00.000Z"
+      },
+      {
+        "title": "MoK: A Mixture of Koopman Operators for Learning Visuomotor Policies",
+        "link": "https://arxiv.org/abs/2612.00968",
+        "source": "arXiv",
+        "publishedAt": "2026-12-02T05:00:00.000Z"
+      }
+    ]
+  },
+  {
     "date": "2026-12-01",
     "trends": [
       "人間型ロボットの制御と能力の高度化：全身制御、多体協調、リアルタイム触覚フィードバック、自然な動き生成など、人間型ロボットの複雑なタスク実行能力と堅牢性が飛躍的に向上しています。",
@@ -15873,546 +16404,6 @@
         "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWXpmOVM2YnVnRkFEa05jdFotQ09zbGRJbGRnamNQNk84SER4R09xczNVT2JVejFtU3lJdHZmUUdSQ04yVjNEOF9SWlNEM2dtUXd6M19zdlRKNkRZT09wWXJJaGRYOFc0OW9zOXRobnlHZnhmandFdXJPU3FVX21jeHdzQXhTdDRmOEU2VDJjc2tna2dhdWFSb01kOV9PX2NIVGNNQzVoLTl4QWZsWWlLWDBjU0RUNThhc3pKWlNGZ0JxajUtUmhTUjBxcTZfZEh1RmhrNVRrR0p3bmRoelBkdU1nR1JlWlJ4RURPUTRB?oc=5",
         "source": "日経クロステック",
         "publishedAt": "2026-11-01T07:32:24.000Z"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-01",
-    "trends": [
-      "人型ロボットと物理AIの技術進化が加速し、医療、宇宙、工場など多岐にわたる分野での実用化が具体化しています。",
-      "物流・製造業における大規模な自動化投資が続き、AI搭載ロボットによるサプライチェーンの全面的な効率化が進み、市場が大きく変革されています。",
-      "ロボット開発を加速させるための基盤技術（ROS 2、AI開発プラットフォーム）と、Nvidiaなど主要企業との連携強化が活発化しています。"
-    ],
-    "categories": {
-      "論文・技術研究": [
-        {
-          "title": "柔らかい医療用ロボット向け圧力不要の成長ロボット",
-          "link": "https://robohub.org/pressure-free-growing-robots-for-soft-medical-robotics/",
-          "source": "Robohub",
-          "publishedAt": "2026-07-23T07:53:40.000Z",
-          "summary": "英リーズ大学とUCSDの研究者が、柔らかい医療用ロボット向けに圧力を使わずに成長するロボットを開発し、RoboSoftで最優秀論文賞を受賞しました。この技術は、デリケートな物体や複雑な生体構造とのより安全な相互作用を可能にし、医療分野でのソフトロボティクスの可能性を大きく広げます。",
-          "impactScore": 8,
-          "imageUrl": "https://robohub.org/wp-content/uploads/2026/07/Robosoft_BestPaper_FeatureArticle-1024x354.png"
-        },
-        {
-          "title": "宇宙ステーションOS v0.9.0リリース：ROS 2 JazzyとPixiが新しい開発基盤を確立",
-          "link": "https://discourse.openrobotics.org/t/space-station-os-v0-9-0-released-ros-2-jazzy-pixi-and-a-new-development-baseline/59382",
-          "source": "ROS Discourse",
-          "publishedAt": "2026-10-31T16:19:01.000Z",
-          "summary": "宇宙ステーションOS (SSOS) のv0.9.0がリリースされ、ROS 2 JazzyとPixiによる再現性の高い開発・実行環境が確立されました。これにより、クルーが搭乗する宇宙ステーションのシミュレーション、統合、運用が効率化され、宇宙ロボティクス開発の新たな基盤となります。",
-          "impactScore": 8,
-          "imageUrl": "https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/b/c/bc79cafae551037d3399243154aba0191391ce00_2_690x344.png"
-        },
-        {
-          "title": "シェフラーとWandelbotsが技術提携、ロボティクスAIのオープンプラットフォーム開発へ",
-          "link": "https://roboticsandautomationnews.com/2026/10/30/schaeffler-and-wandelbots-enter-into-technology-partnership/106502/",
-          "source": "Robotics & Automation News",
-          "publishedAt": "2026-10-30T19:13:30.000Z",
-          "summary": "モーション技術企業シェフラーが、ロボティクスと物理AIを手がけるWandelbotsと技術提携を発表しました。この提携により、産業用および人型ロボットにおけるAI活用を可能にするオープンプラットフォーム「Wandelbots NOVA」の開発が加速され、世界中の工場でのAI導入が促進されます。",
-          "impactScore": 8,
-          "imageUrl": "https://roboticsandautomationnews.com/wp-content/uploads/2026/10/Schaeffler_Humanoid_Assembly.jpg"
-        },
-        {
-          "title": "AstraQuaがNASAから130万ドルの物理AI契約を獲得、航空機安全技術を推進",
-          "link": "https://roboticsandautomationnews.com/2026/10/30/astraqua-secures-1-3-million-nasa-contract-for-physical-ai/106499/",
-          "source": "Robotics & Automation News",
-          "publishedAt": "2026-10-30T19:03:05.000Z",
-          "summary": "物理AI企業AstraQuaが、NASAから130万ドルの契約を獲得し、電動およびハイブリッド電動航空機向けのAstraSense技術開発を進めます。この技術は、物理AIの中核である安全性に焦点を当てており、高度な航空モビリティにおける航空機の健全性監視を革新するものです。",
-          "impactScore": 8,
-          "imageUrl": "https://roboticsandautomationnews.com/wp-content/uploads/2026/10/AstraQua-1.jpeg"
-        },
-        {
-          "title": "Humanoid社、Nvidiaとの協業を拡大し次世代人型ロボットの基盤を強化",
-          "link": "https://roboticsandautomationnews.com/2026/10/30/humanoid-expands-collaboration-with-nvidia-to-power-its-next-generation-of-humanoid-robots/106493/",
-          "source": "Robotics & Automation News",
-          "publishedAt": "2026-10-30T18:12:01.000Z",
-          "summary": "英国のAI・ロボティクス企業Humanoidが、Nvidiaとの協業を拡大し、次世代AI搭載人型ロボット向けの高性能ロボットエッジランタイムを構築します。Nvidiaの先端技術を統合することで、人型ロボットの処理能力と機能が大幅に向上し、その実用化を加速させます。",
-          "impactScore": 9,
-          "imageUrl": "https://roboticsandautomationnews.com/wp-content/uploads/2026/10/the-humanoid-ai-1.png"
-        },
-        {
-          "title": "J-HRTI拠点稼働、人型ロボット40台でAIデータ収集を開始",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nZTVfQjJKeHp2a3k4Vnh6cktEWUR3WnFnTzFtcG5jQURiR250TGpkSXc4TEc3OTBsN1JmLXZVZTRDalRzLVRqVF9PQ2tZbXh5QXpIWGpoNjY1eG8zVGdIY2Y1NEU5OWpq?oc=5",
-          "source": "日経クロステック",
-          "publishedAt": "2026-10-29T20:00:00.000Z",
-          "summary": "J-HRTIの新たな拠点が稼働し、40台の人型ロボットを用いた大規模なAIデータ収集が開始されました。この取り組みは、人型ロボットのAI学習に必要な膨大なデータ不足という課題に対処するもので、ロボットの高度な自律行動実現に向けた重要な一歩となります。",
-          "impactScore": 9,
-          "imageUrl": ""
-        },
-        {
-          "title": "フィジカルAI半導体の鍵は「低遅延と拡張性」、川崎重工が国内新興企業製を採用",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfTWtQZHF2Z2FIdjFrWlpVdGtTeXJfSGpBQU9UVE9QcTJvcFBPc0ZWcGc4OXdOSlpJZmRlRnhRQ0Z0RVZpN2dwX0wxdmVYZXNjamR5cHpLMHBhdzVCX2xIRWpuUXVid1E?oc=5",
-          "source": "日経クロステック",
-          "publishedAt": "2026-10-28T20:00:00.000Z",
-          "summary": "フィジカルAI半導体の開発において、低遅延と拡張性が重要な鍵を握ることが示され、川崎重工が国内の新興企業製半導体を採用しました。この技術は、ロボットが環境と高速かつ正確に相互作用するために不可欠であり、次世代の産業用AIロボットの性能を大きく左右します。",
-          "impactScore": 9,
-          "imageUrl": ""
-        }
-      ],
-      "実用・社会実装": [
-        {
-          "title": "ロボット工学者チャーリー・ケンプの一日：自立支援ロボットへの道のり",
-          "link": "https://robotsguide.com/learn/a-day-in-the-life-of-a-roboticist-charlie-kemp",
-          "source": "IEEE Spectrum",
-          "publishedAt": "2026-09-28T21:48:56.000Z",
-          "summary": "Hello RobotのCTOであるチャーリー・ケンプ氏は、人々の生活を理解することから有用なロボット開発が始まると語ります。障害を持つ人々との協力経験が、日常生活を助け、自立を支援するロボット「Stretch」の開発に繋がっており、人間中心のデザインの重要性を示しています。",
-          "impactScore": 7,
-          "imageUrl": "https://spectrum.ieee.org/media-library/man-standing-beside-a-tall-wheeled-robot-smiling-and-waving-at-the-camera.jpg?id=67880303&width=1200&height=800&coordinates=0%2C83%2C0%2C84"
-        },
-        {
-          "title": "Maximo Roboticsが大規模太陽光発電プロジェクトで30万タスクを達成",
-          "link": "https://roboticsandautomationnews.com/2026/10/30/maximo-robotics-completes-300000-tasks-in-utility-scale-solar-projects/106532/",
-          "source": "Robotics & Automation News",
-          "publishedAt": "2026-10-30T21:48:43.000Z",
-          "summary": "物理AIプラットフォーム企業のMaximo Roboticsは、自律型建設ロボットが大規模太陽光発電プロジェクトで30万件以上のタスクを完了したと発表しました。これにより、作業員一人あたりの設置速度が2.5倍向上し、再生可能エネルギープロジェクトの生産性向上に大きく貢献しています。",
-          "impactScore": 8,
-          "imageUrl": "https://roboticsandautomationnews.com/wp-content/uploads/2026/10/maximo-robotics-300k-1.png"
-        },
-        {
-          "title": "欧州の自動運転市場が加速、ロボタクシープログラムが拡大",
-          "link": "https://roboticsandautomationnews.com/2026/10/30/europes-autonomous-vehicle-market-gathers-pace-as-robotaxi-programs-expand/106496/",
-          "source": "Robotics & Automation News",
-          "publishedAt": "2026-10-30T18:56:08.000Z",
-          "summary": "ヨーロッパの自動運転分野は、自動車メーカーやテクノロジー企業がロボタクシー、自動運転、自律型貨物輸送プログラムを拡大し、重要な局面に入っています。Nvidia GTC Berlinなどのイベントで多数のプロジェクトが紹介され、地域全体で自動運転技術の導入が加速しています。",
-          "impactScore": 7,
-          "imageUrl": "https://roboticsandautomationnews.com/wp-content/uploads/2026/10/nvidia-european-automakers-hyperion.jpg"
-        },
-        {
-          "title": "E2E自動運転の業界地図：AIモデルなど4分野に注目、テスラ追撃へ参入増加",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xUlMyX1c3N1hDYWk5aXY5MUxvdWVhbFd6dVo4Zy1OWVo5QU5oeDBrZU9UckJfT1hRcEJDTmtxUmlueVRhYm1HUEhzZ2QzakNONWthUkNzWnAxelhRUVVkRWZZVUdnQXZXaHdtUg?oc=5",
-          "source": "日経クロステック",
-          "publishedAt": "2026-10-29T20:00:00.000Z",
-          "summary": "E2E自動運転の業界地図が注目されており、AIモデルをはじめとする4つの重要分野で参入企業が急増しています。テスラを猛追する動きが活発化しており、技術競争と市場拡大が予測され、自動運転技術の未来を形成する上で重要な動向となります。",
-          "impactScore": 8,
-          "imageUrl": ""
-        }
-      ],
-      "ビジネス・投資・経済": [
-        {
-          "title": "Foundry Roboticsが1億ドル調達、米国初の組立向け自律型工場を建設へ",
-          "link": "https://roboticsandautomationnews.com/2026/10/31/foundry-robotics-raises-100-million-to-build-americas-first-autonomous-factory-for-assembly/106564/",
-          "source": "Robotics & Automation News",
-          "publishedAt": "2026-10-31T08:08:56.000Z",
-          "summary": "Foundry Roboticsは、1億ドルのシリーズA資金調達を完了し、米国初の組立向け自律型工場を建設する計画を発表しました。この巨額な投資は、AIを活用したロボティクスが製造業の未来を再定義する可能性を示しており、生産効率の大幅な向上に貢献します。",
-          "impactScore": 9,
-          "imageUrl": "https://roboticsandautomationnews.com/wp-content/uploads/2026/10/Foundry-Robotics-1.jpg"
-        },
-        {
-          "title": "ウォルマート、Symboticとの倉庫自動化契約を60億ドルで拡大",
-          "link": "https://roboticsandautomationnews.com/2026/10/30/walmart-expands-symbotic-warehouse-automation-deal-with-6-billion-commitment/106538/",
-          "source": "Robotics & Automation News",
-          "publishedAt": "2026-10-30T21:56:49.000Z",
-          "summary": "ウォルマートは、Symboticとの商業契約を60億ドルに拡大し、米国内25の地域配送センターにAI搭載ロボティクス技術を導入します。この大規模な投資は、サプライチェーンの効率を飛躍的に向上させ、小売業界における自動化の新たな基準を確立するものです。",
-          "impactScore": 9,
-          "imageUrl": "https://roboticsandautomationnews.com/wp-content/uploads/2026/10/Walmart-Teams-Up-With-Symbotic.jpg"
-        },
-        {
-          "title": "AIロボット部品市場が活況、売上高が5年間で7倍に成長見込み",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MaHNaMVVyNDU5RlAxMFduU084blFiekxoUmJpWTJXaTZPeGI3bDFuYWhDN1lJZGpTQks5TnhEdldfNXN6OHZuRG51WWRFcDdkMkJmSERXZ2ltTGsyTDZoMlBKY1plOUxM?oc=5",
-          "source": "日経クロステック",
-          "publishedAt": "2026-10-29T20:00:00.000Z",
-          "summary": "AIロボット部品市場が急速に拡大しており、今後5年間で売上高が7倍に成長する見込みです。この活況は、AI搭載ロボットの産業および商業分野での需要増加を反映しており、ロボット産業全体の健全な成長と技術革新を後押しする重要な指標となります。",
-          "impactScore": 9,
-          "imageUrl": ""
-        }
-      ]
-    },
-    "otherArticles": [
-      {
-        "title": "Unusual robotic animals can prove their utility",
-        "link": "https://www.therobotreport.com/unusual-robotic-animals-can-prove-their-utility/",
-        "source": "The Robot Report",
-        "publishedAt": "2026-10-31T12:30:46.000Z"
-      },
-      {
-        "title": "Small, medium or large, a robotic fish maintains its swimming ability",
-        "link": "https://robohub.org/small-medium-or-large-a-robotic-fish-maintains-its-swimming-ability/",
-        "source": "Robohub",
-        "publishedAt": "2026-09-28T11:24:15.000Z"
-      },
-      {
-        "title": "How green is your robot? And other awkward questions",
-        "link": "https://robohub.org/how-green-is-your-robot-and-other-awkward-questions/",
-        "source": "Robohub",
-        "publishedAt": "2026-08-26T07:36:33.000Z"
-      },
-      {
-        "title": "Anthropic's watermark rollout leaves a loophole on two older Claude models",
-        "link": "https://the-decoder.com/anthropics-watermark-rollout-leaves-a-loophole-on-two-older-claude-models/",
-        "source": "The Decoder",
-        "publishedAt": "2026-10-31T19:20:55.000Z"
-      },
-      {
-        "title": "OpenAI plans to train models on Daybreak Blue cybersecurity session data that was previously off-limits",
-        "link": "https://the-decoder.com/openai-plans-to-train-models-on-daybreak-blue-cybersecurity-session-data-that-was-previously-off-limits/",
-        "source": "The Decoder",
-        "publishedAt": "2026-10-31T16:38:37.000Z"
-      },
-      {
-        "title": "Beekeeping tips and wrestling advice can train AI models to sabotage oversight",
-        "link": "https://the-decoder.com/beekeeping-tips-and-wrestling-advice-can-train-ai-models-to-sabotage-oversight/",
-        "source": "The Decoder",
-        "publishedAt": "2026-10-31T15:06:14.000Z"
-      },
-      {
-        "title": "Microsoft offers a quarter of its workforce voluntary severance while shielding AI-critical teams",
-        "link": "https://the-decoder.com/microsoft-offers-a-quarter-of-its-workforce-voluntary-severance-while-shielding-ai-critical-teams/",
-        "source": "The Decoder",
-        "publishedAt": "2026-10-31T10:43:58.000Z"
-      },
-      {
-        "title": "Google Deepmind creates a global map of forests with satellite data and AI",
-        "link": "https://the-decoder.com/google-deepmind-creates-a-global-map-of-forests-with-satellite-data-and-ai/",
-        "source": "The Decoder",
-        "publishedAt": "2026-10-31T10:15:45.000Z"
-      },
-      {
-        "title": "OpenAI raises just $11 billion of its $30 billion target as big investors lose their AI appetite",
-        "link": "https://the-decoder.com/openai-raises-just-11-billion-of-its-30-billion-target-as-big-investors-lose-their-ai-appetite/",
-        "source": "The Decoder",
-        "publishedAt": "2026-10-31T09:22:52.000Z"
-      },
-      {
-        "title": "Agentic Development platform for robotics",
-        "link": "https://discourse.openrobotics.org/t/agentic-development-platform-for-robotics/59385",
-        "source": "ROS Discourse",
-        "publishedAt": "2026-10-31T19:55:50.000Z"
-      },
-      {
-        "title": "‘First’ insurance policy for domestic humanoid robots in the UK",
-        "link": "https://roboticsandautomationnews.com/2026/10/31/first-insurance-policy-for-domestic-humanoid-robots-in-the-uk/106568/",
-        "source": "Robotics & Automation News",
-        "publishedAt": "2026-10-31T08:22:03.000Z"
-      },
-      {
-        "title": "Why Automated Cells Are Pulling Inspection Onto the Shop Floor",
-        "link": "https://roboticsandautomationnews.com/2026/10/30/why-automated-cells-are-pulling-inspection-onto-the-shop-floor/106560/",
-        "source": "Robotics & Automation News",
-        "publishedAt": "2026-10-30T23:55:20.000Z"
-      },
-      {
-        "title": "Bleu Robotics raises €5 million to scale humanoid robot deployment in factories",
-        "link": "https://roboticsandautomationnews.com/2026/10/30/bleu-robotics-raises-e5-million-to-scale-humanoid-robot-deployment-in-factories/106554/",
-        "source": "Robotics & Automation News",
-        "publishedAt": "2026-10-30T22:49:02.000Z"
-      },
-      {
-        "title": "Global Ocean Robotics Day highlights advances in autonomous underwater robots",
-        "link": "https://roboticsandautomationnews.com/2026/10/30/global-ocean-robotics-day-highlights-advances-in-autonomous-underwater-robots/106546/",
-        "source": "Robotics & Automation News",
-        "publishedAt": "2026-10-30T22:41:24.000Z"
-      },
-      {
-        "title": "Opentrons raises $40 million to expand AI-powered lab automation",
-        "link": "https://roboticsandautomationnews.com/2026/10/30/opentrons-raises-40-million-to-expand-ai-powered-lab-automation/106542/",
-        "source": "Robotics & Automation News",
-        "publishedAt": "2026-10-30T22:29:10.000Z"
-      },
-      {
-        "title": "Aurora outlines plan to scale to 30,000 driverless trucks",
-        "link": "https://roboticsandautomationnews.com/2026/10/30/aurora-outlines-plan-to-scale-to-30000-driverless-trucks/106529/",
-        "source": "Robotics & Automation News",
-        "publishedAt": "2026-10-30T21:24:21.000Z"
-      },
-      {
-        "title": "7 Managed Transportation Providers Manufacturers Should Know in 2026",
-        "link": "https://roboticsandautomationnews.com/2026/10/30/7-managed-transportation-providers-manufacturers-should-know-in-2026/106511/",
-        "source": "Robotics & Automation News",
-        "publishedAt": "2026-10-30T19:57:17.000Z"
-      },
-      {
-        "title": "Jungheinrich and Automha partner on warehouse automation",
-        "link": "https://roboticsandautomationnews.com/2026/10/30/jungheinrich-and-automha-enter-strategic-partnership-for-the-gradual-automation-of-existing-warehouses/106507/",
-        "source": "Robotics & Automation News",
-        "publishedAt": "2026-10-30T19:22:24.000Z"
-      },
-      {
-        "title": "OpenAI、「GPT-6.1 Terra」を発表 API料金をGPT-6.1 Solの半額に、視覚的推論とコンピューター操作を強化",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03MklpcS1MWUJrX3dDRWo0QjRTdHFWV1dKTVl0cXI3MXo1cVNobXp2VzVYQkVXNkZ5NlYxcV84RDB6azF4WUNyckNGakFjVURjRlNNdjdwUFlkZw?oc=5",
-        "source": "Ledge.ai",
-        "publishedAt": "2026-10-28T08:08:22.000Z"
-      },
-      {
-        "title": "Meta、AIエージェント「Muse」を日本で提供開始 北米外で初、メルカリやマネーフォワード MEとの連携も予定",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EQjBsX1JQS1BqMFlkZUhXck0zVk91RWNZMzNQa0RQZjRQX1JQSXAyM3JsRnVBenNBQXoxWXlRSlBPY1VKQUk4RlNRX3JHWm1aSU1vRGhXak9jdi00?oc=5",
-        "source": "Ledge.ai",
-        "publishedAt": "2026-10-28T01:22:39.000Z"
-      },
-      {
-        "title": "マンション工事停止の仮命令を取り消し 高裁決定、盛土規制法違反は認定（2ページ目）",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rYUtkcUlPME9pQmpjbm9lWFA5c1h4dnBLbGwtcWwxOHNfQlJKMjQ5Y2ZXLUNyOTNHUFlOWkJXSmp5WkJjWjZWckIxQjdQRlBlOUJUMGhna0NyOWUtVGpEVGFkX29oclU5T3Z3NA?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-29T20:00:00.000Z"
-      },
-      {
-        "title": "アクセンチュアがOpenAIのセキュリティー基盤導入を支援、中堅企業も照準",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OYndvV1hrQkVMNzdJejNqOTIweFplQ0pGMWRNX1BWNUVwYU5tSldCVGtwYk9WWXRjc1E1X043SWJoQVBkaGwxc3MzWmhZSjhLMDczZUZrelE0dF9ienNxYnFIUHpvREU?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-30T08:20:00.000Z"
-      },
-      {
-        "title": "富士ソフト子会社が新ERP「BizSaaS」、業界特化で差異化 最初はIT業界向け",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lSnhIdFVuU0laeUtzbm52TTZ5YkRsb0pnc3JYU3FxQlplLVhKVk9ncnVTVWdqTGh2YUlERFI0aUVKdkg2UnU4cGNyWmRtcEkzWGkwbXYtSVY2Zl9Q?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-30T02:25:00.000Z"
-      },
-      {
-        "title": "GMOのサイバー攻撃対応は適切だったのか、3つの重要な判断を振り返る",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wWkN6TjRUTzFJRjZVWWluOXZwbTQwNFpHX0hzVVV6eTJQNUZKTGNXZkVTZXJ0YlBaZ3hjMndxVE9mZG9YYzhjeThNbWZkYnVIbEd1OTNHRDZLcHdCT2p1bTlLc0k3VU0?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-29T20:00:00.000Z"
-      },
-      {
-        "title": "Binanceで資金流出、影響額は推定1兆円規模 DevOpsエンジニアのPC侵害か",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94WGtoRkNsdmQwYXpxU0VZdDRqd0FpaTI1WVVEc3A1MHlESFNyUmIwOEs3V2gwVzh1bUFLWFViTnJXUTJqaGhQNkNtems1SHhYNFZ2Nm4wUmhwNEZP?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-30T05:00:00.000Z"
-      },
-      {
-        "title": "ガバメントAI基盤「源内」、18万人に国会答弁作成支援アプリを試験提供",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBanhQSjI3MUJRYkJCUU9RTGRMWUFmODE1YnNmQVMtU0VteDU1WE5hTF9Fb2JDZ2ZIcXdmZFhBR0xuSDlHbWQ3RU9TREExdTRqS1Nfd3BYVU5jTUhN?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-30T08:00:00.000Z"
-      },
-      {
-        "title": "エージェントの性能支える「ハーネス」、変わる役割 改善はAI自身にお任せ（2ページ目）",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNnRmV2hPV2VsTTd1T2ZmbjM2bmlOWmJSYjZNOFdsbVRDUVVMUVVZcFpJNW5oV0JpMzNHbWN4LVNfZDZ1blVVMDlJLW5HTU1FejBleXhWbVJlU3Ffdk5zUGNCNEVUdlQ2Si1yT3FSTTE3X1c2QUI0VmhKbWROVFVVNlZ5SXUtbWpYYTgxcTZYTm94N21JclpFM2hBSEdWWEhJRW90YTdEX3Frc2trbTF5S1ZR?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-29T20:00:00.000Z"
-      },
-      {
-        "title": "CES 2024に見る、生成AI革命最前線",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdkhJVVZjZkZ2Ykxhb0FjSE9ZZ3lSdGMtcFVsNXBpX2V1Z2gyelFSZ0RwVlZMdlRSZk5nTzZJZUhXcVJVOGVwT2Z3WGNFMmhmM3hDQWxyMXZWUHkxTVRxSHJzR3pIbmE4RkhhYldqaHVxZDdUZUFxaXlCcjhtbGpqVVExSC12a3Z5NDJmWlA4MkpCVXBncHBMdXdpejgyOTZWQU80a1RrRFdrZnMxRTdiYVBTRHpyenloaTdhbTNIR0lMQmZ4cmVUdzFseEc0NWc?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-29T03:48:30.000Z"
-      },
-      {
-        "title": "連載（5710ページ目）",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55TzFyY1FCV09BSWlQdjVXTTRRek1DXy1iNFc0Ri1zNkhTeXJtSDEtNVFpeEVYODlrS3pZcE1TNkh2WjNpNDZrV2xQd3BVbHppdVlVVlducTZnektBZ21EaEZ3?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-30T03:10:23.000Z"
-      },
-      {
-        "title": "AIロボット、ハードの中核",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MNUhUNExGbW5iRjlBVDFuVGRRX0luMjNXY0lvOEhfai1sNWNJYkMyb2VJT2cxWlotSkh3VGlEdnlIb1g0V1ExLUlTWHlYLW9ISlhrYkVES0t4MWNUeGhLMQ?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-29T20:00:00.000Z"
-      },
-      {
-        "title": "インターネットの決まり事の決まり方",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBneEl4cHB3V1l4a1ZWdFFPSjYtaURzdzRyQ2stYmc4eDI2c0hrcWtpdHFiRUdWXzcteVBmUUYxdVNqaFRZZWYyWE1YaXNDNUliQTljZGRfajlNNzRqMjI2alZ4Qlhrdw?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-29T22:00:00.000Z"
-      },
-      {
-        "title": "フォーク形の木質列柱の先に広がる水平線、パソナが淡路島に長期滞在施設（2ページ目）",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5XWUdrSi1VaHlOMnJrRVUweW9wMHhoOEoyNHpfb3pGMFktVWZiVXZWRmxyaVctMXlEOGdaMXh0U3BUYTc0Mk01QzJsMW1yMkZJZ25NZmVvTkJONVU5elY0dzhKYnZ1N2pVV0VmVWFHTXN5Zw?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-29T20:00:00.000Z"
-      },
-      {
-        "title": "活用広がる「マテリアルズ・インフォマティクス」、AIで材料開発を変革",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53STAyWFZEOEpJMXJLQ0FGZWd6TFNVOVdQZnBWcURWOW9OSEJQblVyOFFQQ2xOMTc5dzFuN1ktcW95ZDVyc2Q5TC1OdTJlM25uVXNPMzFJa3dTNjl0bm1lWV91YnZiS1hxZ0pRSg?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-29T20:00:00.000Z"
-      },
-      {
-        "title": "AI普及が生むブルーカラー長者",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBVXFSU25hNVB1Y041c193VFctdHJWUDMtamJCV2xxeEhWVkUxamhMSy1HTk5VTTk4UFRDazV5a3AzYmlXai1qQWQ0b215bmJ3cnBCR0VZczBYdkpBcHB2SzZDc3lkVUlP?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-29T20:00:00.000Z"
-      },
-      {
-        "title": "1万円強のGPS内蔵スマートウオッチ、1.74型の有機ELで最大21日間駆動",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OMjFpdTVMbDk5UnRBVzNVbXc0bXJUcUpsNUlXMXpRT2VTSEFWRlpNTEl2TVBiX0RuRFVWc3VNdE8tRUFlTWpyVmV0Z3ZLMmM1OTg1Y0lmdlVuNHQ0eTdmdVFrUHJFYXBBVVdSTQ?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-29T20:00:00.000Z"
-      },
-      {
-        "title": "中国ギガキャスト、新加工法を智界「V9」が採用 マグネシウム成型も話題",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1oRi1DQlZPMjFaY0ZaZzBqaVQ3Q2ctbDJkbFliOFR0NHFvOHQwak42TkNxa1hWdGUyUkN4LXBiMmxNNDI5cjVRanpqcFBBWEMyQ05jUlZjRXMwdTB1QmVsOU1FRFZ4M1FTSEVGcA?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-29T20:00:00.000Z"
-      },
-      {
-        "title": "第一三共、創薬プロセスを量子技術で高速化 開発期間とコスト削減に期待",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42QWFaMFV2SDZTcHgwZFNRcVVNeXJrZDhEeE5VN01wU0hPNzJycWM2QWRxZGZERzZmUG9xeGxsaTlFRk8tUlFfdWtyOG1lRmF6c2x5UXdiTjY1dERVN0dhQjJLLTNsdTlqTFpGMw?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-29T20:00:00.000Z"
-      },
-      {
-        "title": "大切なのはマネジメントと技術",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45YWZERUUydnp2WXlkelRJZDQxM3BqZmhpdlltRHFCRmQwLUtPTmllVmxzMEc4RXJwMWpKTkJYb3llc1hqc0dwbWxPUUtPN3lJdGRsNEY3Y0ZjckwzWTlqUEtITEZ1M1Ew?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-29T20:00:00.000Z"
-      },
-      {
-        "title": "JR東日本の新コード決済「teppay」の上限額はなぜ30万円なのか",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QNERXdW5LRE5BR2N0VVJWS1NqTzFHU3NQVDRRajMxUEtZam9yUnVtakhnY255dEduZVI2Qk9mMjlUVWtmM0swc2tyaHl0YXc1RHZOSkw0YnNRay02QmhfTXB6dnpfNl9OeVE?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-29T20:00:00.000Z"
-      },
-      {
-        "title": "部品に名乗り上げる日本とドイツ、米中対立の間隙を突き第三極へ",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PSzROT1lkQk9sQ0xXNDJYOE42SW9rVWg5djBUZGoxWGRVMXh5VU51bWZSZ185QlhFQXpnQ2xBdWJ1ZklnRWgyMlBLLXI2WnFyTVVkNWZCUW1BNEMzaTVZZkN5SXJjYkc0?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-29T20:01:00.000Z"
-      },
-      {
-        "title": "遊戯機器の客席落下で死亡事故 東京ドームシティ、安全管理体制に課題",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HVUM5TmJFbTktdURUZlB6NFlZVDA0RlBZUk9RQVdRa2JkUXo3M0FrRWZ6ZzVxY2xuZmFubGxybEd0TnVxczYxLWNYTmV3c3hTQ1FfNXp0eTJsR0pDb3FuZFBjLVdyTWpF?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-29T20:00:00.000Z"
-      },
-      {
-        "title": "米データセンター建設、1世帯に1万ドル提示 住民側は「賄賂」と反発",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91WFd2SnpxeXVrMTNpSlQxZDk1SHh1ajdsX0oyR2Z3ZkplUkd4djBKNFBsdnJpcUh2VVFlU0xPSGVKb1VDd3RIMkxsZGc0T2ViS1FsYXJUSS1sVFpoNUZIQkZLUlRzNkU?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-29T20:00:00.000Z"
-      },
-      {
-        "title": "住宅で培った技術で非住宅マーケットに挑む",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hYWdpTWxRaW9tSXBkNGw1N0xudWN4c0RLa3lMczFoVEhuZW5PY0NQSFpLdHVjU2hXTmdnZUVvZXNQZkVzUlRWREFxTUdrV29tTDdKQWVPUy0tU2tLODFZY1lHLVBpdHE1N2dkYw?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-29T23:00:00.000Z"
-      },
-      {
-        "title": "永守氏ら提訴のニデック「正しいこと最優先に」、上場維持は見通し見えず",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1EOFdlbDRtOGozM1BSNDREa2ZmV3NOYl9JdjZnUHhpM1ZqbEJkdVNqRFNBRWREU0lWSFJzUHFiU1VDc2ZHanQ4R0pQOUJOSFZ3eDE5OUthVW1OTXF0NE9Ma2ttb0pMZHM?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-29T20:00:00.000Z"
-      },
-      {
-        "title": "スマホをかざしながら問題の解決策を知る、AIアプリのカメラ機能",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjYU84UTZNM2k0cnZFaEFIbE9scFNMNVUxZ2lXaEpJQXJ6aUl5b2NPQkswUy00RWZVZ3h2ZWpjRG0yN2NLS0JZTVhjc0h0NWU2UmRfRlpYNGhlUlNSVU9aaFZyZVUyX1g4c3pwMw?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-29T20:00:00.000Z"
-      },
-      {
-        "title": "IDOMが目指すAX時代のデータ基盤、AIの精度高める鍵は「意味付け」",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1TXoyVy1neVRaN1dZVi0zQzJvcDVKZTBlWjJqakJjQ2hBZ1UzR0gxdDNpek03MkNhYmZZX3VmTzJOMm5kckFkWTltdWNLSllTU3FRcWpLSmNIZC0wM2M5bzRRLWhTdzlrSk4wSQ?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-29T20:00:00.000Z"
-      },
-      {
-        "title": "「Dire Wolf」の攻撃が急増 ファイルの一部を暗号化し高速化",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0c0o3OVpxRmpyY0ZkQXRkOFFuclZzMkhjZUUzR3ZlRE51WkRzejZBX3VUalFfclkxMzdybnY1THR3bUdMMmZNcUF6X0JIdldidkc5QTY0NUctYWZXcUlZLXNMUzM1SDQ1SXdqWDhRVzliRGc?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-29T22:00:00.000Z"
-      },
-      {
-        "title": "スズキ、車体骨格に1.7GPa級ハイテン 技術トップ「120kg軽量化を検討」",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sWDNaNDdxUHVlNG9lYTg3blI1MzFGWHhfTzgtVndXNjZQbHFIYkRXYTNTbHc4UnpTZDZMcHRWRk5zRGd3d3BzREQ4QzcwV25EY1l5SDUwcUlveW1fbzlpOGhCVlBBQXBx?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-29T20:00:00.000Z"
-      },
-      {
-        "title": "「効果あり」6割、研究開発で成果 課題は技術データの整理・構造化",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44QkJnTnlnaW1URWNSd1RlMkNIQ0llWE43UTFkRXBET1Nwd2tBRF9XYXhpVnBKX3VCMXRjdXYtQW45ZWRKaFlOaFR4ZENLbXhrSnVFYnNETjEtMFhTWEpvRnQyQ2FuQkhq?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-29T20:00:00.000Z"
-      },
-      {
-        "title": "日揮HDの「バイオものづくり」、鍵はスケールアップ 研究の最前線に潜入",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50eGJWLUFzVHJybndYc1kzdjZBNEZVZDZGZmdZY2Q3R2dFdHZXYkZTYTZseWdFNXVJUnRrN3ZkNGk2MEkwSW9xOUJaNGYtMlRlQXBZTFZyeHFuQ0VuOVNuSWEzaHp6ZjdWcHZtaQ?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-29T20:00:00.000Z"
-      },
-      {
-        "title": "録画機器にタブレットやスマホをWi-Fiで接続、放送中の番組も視聴できる",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BcWlwWW5PRm9GMFRaaGxUZ1VqSHF1SzBqeG5RNldfaUZ5dl9BQ0RzQVVVVmMxYi1WSFJmY1RfRXJHZEZ2QmlEVDRoQll1d0wtSUZyX3N0N3Z6V1VlbGpUa1J0MGtidFVOOXNLeg?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-29T20:00:00.000Z"
-      },
-      {
-        "title": "生成AIを脳みそにするな、若手土木技術者に自分を重ねた新人記者のジレンマ",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GcEFNRlAtVlQ5UEg4R2JDeFd0aFozZFE2M0RkSF9JbkdxZU9jd2x0d0pXdFYzYTZORU1IeHJ1Qklma1M2MnlPRmVrekRqSlBfbXdMNElPUTcwUnFkc21EWm96R3NhLXdOSXh3dg?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-29T20:00:00.000Z"
-      },
-      {
-        "title": "「Qilin」がリスク評価で首位に、攻撃実行者への好条件提示で勢力拡大",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MVHpXSU5VV3VVREdFRHFDTFNTSXl4bkFQejI4RTJtc2dPU2kwb2hDQ0JMb2s2TjA1WlVVb3UtSkkyNVQ2Um5Zb0ducl9lMlRkYi0zbUJYSDgtZmxjQ2xJSjhUYjRBWmh2aTdSSA?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-29T20:00:00.000Z"
-      },
-      {
-        "title": "日経ものづくり 2026年11月号",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaS1EMF9heEh2dDdpZ1EwXzB1V002Z25LUlBBY29pcUVURHVuNGp0OWlWNGxpZXh5QmNvY3RxUjNlVDEwMFFKWXlVVnZvUFdXTjZLNTZfYkRjTk54cnAzNVBib3B4MG8wWUFCTHZHU0ZnWmtrbERDYUNYN0xWUEJOa3gyM2FrUlNVMV9IQnhFNDVJTEhBdl9WcUFBSEo?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-28T20:08:11.000Z"
-      },
-      {
-        "title": "実務でインバーターを使いこなすポイントは？ モーター制御Q＆A基礎編",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0UnR5VmRWWkN3Q2o3ZjNVNHJsOWVvWHl5azJpUUgwb2lXYXFJczRHYzllYVhwSHZQdEE5RmthcUJScVAyQXZvVWFxZXNKSHhsUjhPRWVHb0h0ZjJpNzNaZnc5eHZDZThNQ0Vqaw?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-29T20:00:00.000Z"
-      },
-      {
-        "title": "欧州の水素導入目標と現実に隔たり、電化をさらに優先に",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ES2ppc3FobFVGZXBRXzRXT1JHeEFZOGFNckVpSXdRNU1ZTUJBa0VFaGtHT19vVkh2TEpWeVk2MXpRbkZFLXdiS0NLSmw3VkkyNGZibkd1UERsX29hdVRROGdaUXZmX0NGWEZVQw?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-29T20:00:00.000Z"
-      },
-      {
-        "title": "日経クロステック ITクイズ",
-        "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNTVZzSFBTM2JJTl9FN2l2aGVoem5UTGlJX2RpQmhfUDJYSWY5UWRHQlpTT2tVOVBBX0N1X3B0clM4TTFlVXB2SFNVc2lvRFBRamp5cGIxVDdYNTFUc3JGSml5NHdhSEZ5LUVvUkt6bVctZFNaVmoxa21GeHhRQ196RjNuVnlNUG5yVEt3QUdiVk9EcTZlTkVRYnBjS1FqVm5fMjN4Q0JJaWprb0tVZm9aT0VoZmZ6NkljTFZjMXEwYUgtd1d1X1dmOUt5VkQtNjhUbEV1NUZSdFhGYXY1YndhYjNNSWFIRGY2UXhLV3ZVNURrS3Vfd3k0eTUxNXhoU09ZZFl1X19HMTJNTV9lZG5oSS1ITUF1bnFUZVE?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-29T08:45:55.000Z"
-      },
-      {
-        "title": "IT Japan 2023からの報告 いざ飛躍へ、シン・ニッポンのデジタル戦略",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR0dtMTFURVRRbHJwRWZQMk1RT1NZWms5U0k1Rm80dWxHYkE0TktUTGJoSVROQk5tTWE5TEJlYmthenItUGItaUNuUVJsN0ZLYVNHcnFfenA2MGxmVlJEdFBZNUU0cWM0QVgydXl2Q19oeXRCdDdadENOQy15S0lQUFI0ZXQ0b0FnRmJZa1hNZzBhMWFyMV84RGJ0V2p1Qkx2bXUzbWpJNzk3a05vTE53ZkMxSkVNM3NLNW9NQy16dXBzMzY4Qnc?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-28T15:55:42.000Z"
-      },
-      {
-        "title": "東京外環トンネル陥没事故はなぜ起きた？",
-        "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxObTNTaHNLdDNtdjRaNnhrQnk5NmhfcWtEMG5zY1JmbUZwU3g0QVZ2bHBrQXFNZnFZZUlkVEhldkYtelhyYWVZcTNwU2g4bENtWlJ2WjBwZHViYllVTDZGcWZ1NkFxdldxS3Y3Vml2UUlHZFVHaE5nSElpaUxJc3ozR2FLSEZoQ1R1NVRtRl9hRmZ3RmhEYTJaZ3hoWC15UXNnTEpSTF92dGtfN1FDZDNyY2VZdTIwcFVnZ1FSZ2ZmUnZsTm8tOVl6dmNVeHBtSndWUzV2WUxhZ0h6X0dOdFNWcHhZalA0X1RRYXVjc2pTUllIc3JJdnNkRQ?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-29T09:18:56.000Z"
-      },
-      {
-        "title": "ケンセツ的視点",
-        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQcUVuME02ODVSS1YyX0lNWllrX3p1a0JPQ21UMnZPVFowUG1MYmQwRDdNS1ZnX2QxVWg1NmtrYlNGdEc0WUo4eW1SNDdFUTFVTENRQkZXY2tHU1oxNXEwY0ZMN0NvQl9pUUJYVlBHNlRqWnBjWUpCYU9xLVY0QzFNNlU0UU1oeHplT1J6R0hwQ2Z0QnpaMzMwR2F6ek00c1RJLXZ0ZVJobXViT3dPTm45c0RMV18wbTVHV09BUDNLdmdOTWMxdW9XQUVZaWN4LTRuMllEaTJka2l4ZEFaNTlQLXFfUmJMcWVpY2FlWFFB?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-28T04:20:23.000Z"
-      },
-      {
-        "title": "「業務変革型DX」の進め方",
-        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObHNIdEVVREFuNkRnMmVESFM1NG9YTjNKXzdxZmtqZ0w3OEpjYk14R0ZIbFZTOTlnMTd6YTJCa3U2RDQwWnhxblFudlEtUzJ2S2I4X0tRMm9ldmh4WF9LRjJXUUFjUFhBRUNrbTJvWmR4UTZmSnJ0MTF1aHJmSWNPZ0p6d0ktUy1hcEtIaUlfU0ZWS2VzeGxvTWpjVHh5MDZlbV9TMmNuWFFSU1lZeUFZNHlnVWhLQkFBQUh4R050R2Q2SHRzaTViUUpXbGFra0xxT2M1WHU0bllrejlyZExCVG9LakE1RjlUZWc?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-28T04:34:35.000Z"
-      },
-      {
-        "title": "ManAIgement（マネイジメント）～AIが革新する経営",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOV2dvejBTWHhOdl83YVlWblVMWWlEY1VwRFd4MUJ3czdFaklYUjVQdHBqcE1XWXhaU0NvT2hNUjJWNnRISFJreExwNzRjSXhCWFh2Sm8xOTRPbE90a0c5RjVFendrNmRvVm1ZaDdGcU5DN0VLM2Jpcy1nOHhERGNHcFpIX1dQRHQ5ZnNlZ29zcF9Ba0M3LTVSX0E4cjM2RDVZOVNyT1J1RzU5RDhyWFlnYVFWanRkaVliX25EWHRkcm8wSURPX0dxdjR6bw?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-28T02:39:22.000Z"
-      },
-      {
-        "title": "「仕事をしなくてもよい」人が登場、AIで失業する人と二極化進む",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51ak5nci0wa2d3Unh6LTlPRmMwSXFkaE9DU1pQSFhRMXpqX3poOEREbWh4UEk5VXJJLVR2d2ZwbGU0MzJzZ3VKYkh2aVJCVnE0NldFa3k4UEZyMjRFNlhaVnlUM2hhWDg?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-28T20:00:00.000Z"
-      },
-      {
-        "title": "中国製の太陽光発電はエネルギー安全保障のリスクなのか？",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5McmVCb0xZc3dkR1VVRDFndUNDX1pyQzNweTJzekV3bFBWVThUUTI2TlF5UzMyZnI4dWxvR2ZhTDVkSGFRVm5NRTlzQlZLM0Jjc2dTVVBoYWFZbzkxSWMzYlhySTU2V1dqTkUwWg?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-28T20:00:00.000Z"
-      },
-      {
-        "title": "1位は「1万5000冊の漫画を中核に、スロープで回遊できる新図書館」",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wa1lIYlhMbXc5enBael9WZl9aUFFkRW1ZMWN6SjM3S05Ra1NMcVBnWVlfd3AwRUZPR3dvcmJDalp2SS1YcFhHOEJEQmNCb3lGZUZNS3czUjQwV3VUTm9oNlhoUFhqeUVrWU04Ug?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-28T20:00:00.000Z"
-      },
-      {
-        "title": "建設業の賃上げに息切れ、実施率が産業別ワースト3位 改定率6年ぶり低下",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoRWR2Zk43WDVkdXgzRF9xbFdqcVVqcHNJX3l6eXFyMjRoVWtqbDV1ZVZrbFJzaWxLektaUFRXSTdhU3lLQTRsdGd1Wl9RTnBMVU5xcXgzWFVjMk1NaEMzN2ppbzdvVnM?oc=5",
-        "source": "日経クロステック",
-        "publishedAt": "2026-10-28T20:00:00.000Z"
       }
     ]
   }
