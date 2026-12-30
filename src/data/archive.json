@@ -1,5 +1,536 @@
 [
   {
+    "date": "2026-12-30",
+    "trends": [
+      "VLA（ビジョン・言語・行動）モデルの推論高速化や階層型エージェントによる、リアルタイム制御および動的環境への適応性の飛躍的向上が進んでいる。",
+      "シミュレーションから実世界への頑健な転移（Sim-to-Real）を実現するため、物理ベースのデジタルツインや幾何学的情報を活用したフレームワークが多数提案されている。",
+      "マルチアーム協調制御や複雑な地形・接触を伴うマニピュレーションにおいて、強化学習やリカレント自己改善手法を用いた高度なタスク遂行能力の獲得がトレンドとなっている。"
+    ],
+    "categories": {
+      "論文・技術研究": [
+        {
+          "title": "「ターザン」のようにぶら下がる：ヒューマノイドのための協調連続バー移動ブランコの学習",
+          "link": "https://arxiv.org/abs/2612.41686",
+          "source": "arXiv",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "summary": "人間のような腕の強さと限られた接触ウィンドウを持つヒューマノイドロボットが、オーバーヘッドサポートを使って障害物を乗り越えるための学習・制御フレームワークを提案する。位相選択的模倣と全身残留教師の蒸留により、失敗時の自動リカバリーを備えた連続的なバー移動ブランコを実現した。",
+          "impactScore": 9,
+          "imageUrl": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+        },
+        {
+          "title": "π0.5を60Hzへ：動的な巧みマニピュレーションのためのリアルタイム推論",
+          "link": "https://arxiv.org/abs/2612.42549",
+          "source": "arXiv",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "summary": "人気のオープンソースVLAモデルである「pi_0.5」の教師ありファインチューニングと推論最適化を行い、NVIDIA RTX 5090上で60Hzの再計画レートを達成した。単一のコンシューマー向けGPU上で動作し、高動的な投てき・キャッチタスクにおいて極めて高い成功率を実証している。",
+          "impactScore": 10,
+          "imageUrl": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+        },
+        {
+          "title": "WareVerse：倉庫用ヒューマノイドのためのデジタルツイン洗練による視覚から相互作用への展開",
+          "link": "https://arxiv.org/abs/2612.41737",
+          "source": "arXiv",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "summary": "倉庫内でヒューマノイドを安全に展開するため、外観だけでなく幾何学と接触物理を予測するデジタルツイン構築フレームワーク「WareVerse」を提案する。LiDARを活用した3Dガウススプラッティングや微分可能接触ワールドモデルにより、未知の物体に対する予測誤差を大幅に削減する。",
+          "impactScore": 8,
+          "imageUrl": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+        },
+        {
+          "title": "AtomBFM：構成可能かつ拡張可能な制御アトムを持つヒューマノイド行動基盤モデル",
+          "link": "https://arxiv.org/abs/2612.42238",
+          "source": "arXiv",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "summary": "手首の位置やボディの向きなどの制御量を独立して指定できる「制御アトム」をベースにしたヒューマノイド行動基盤モデル「AtomBFM」を提案する。事前学習と報酬ベースの後学習を組み合わせることで、多様な全身動作の正確な追従とオンラインでのターゲット編集をUnitree G1実機で実現した。",
+          "impactScore": 9,
+          "imageUrl": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+        },
+        {
+          "title": "DexWAR：ワールドモデル誘導型アクション洗練による信頼性の高い巧みマニピュレーション",
+          "link": "https://arxiv.org/abs/2612.41909",
+          "source": "arXiv",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "summary": "接触の多い巧みマニピュレーションにおいて、視覚情報だけでなくトルク情報も統合したワールドモデルを用いてアクション系列を洗練するフレームワーク「DexWAR」を提案する。VLAポリシーの提案行動に対し、タスク成功を予測する評価器と勾配逆伝播を適用することで、実世界の産業組立精度を大幅に向上させた。",
+          "impactScore": 9,
+          "imageUrl": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+        },
+        {
+          "title": "Code2World2Action：コード誘導型ワールドアクションモデル",
+          "link": "https://arxiv.org/abs/2612.42338",
+          "source": "arXiv",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "summary": "言語指示から直接動画を予測する従来のワールドアクションモデルに対し、事前にコーディングエージェントがシミュレーション環境とコード上でタスクを解決してからポリシーを誘導する「Code2World2Action」を提案する。物理検証済みのツイン動画を活用することで、人間によるデモ動画なしでも未知のタスクやレイアウトに適応可能となる。",
+          "impactScore": 9,
+          "imageUrl": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+        },
+        {
+          "title": "CLARiM：モバイルマニピュレーションにおける関係接地のための閉ループ能動知覚",
+          "link": "https://arxiv.org/abs/2612.42007",
+          "source": "arXiv",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "summary": "複雑な自然言語指示に基づくモバイルマニピュレーションの空間推論と能動知覚を統合したシステム「CLARiM」を開発した。タスク駆動型の次善視点プランナーとローカルシーングラフによる閉ループフィードバックにより、曖昧な状況下でも高い目標接地精度とタスク成功率を実現する。",
+          "impactScore": 8,
+          "imageUrl": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+        },
+        {
+          "title": "マルチアーム行動チャンク：因子分解されたアクターと結合されたクリティックによる協調制御",
+          "link": "https://arxiv.org/abs/2612.42910",
+          "source": "arXiv",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "summary": "複数のロボットアームが協調して動作するワークセルにおいて、事前に完全な衝突回避パスを探索する代わりに強化学習ベースのフローマッチングアクターを用いる「CC-MAC」を提案する。チーム全体のアクションチャンクを効率的に生成し、事前の重いパス探索なしで高スループットな協調動作を実現した。",
+          "impactScore": 8,
+          "imageUrl": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+        }
+      ],
+      "実用・社会実装": [
+        {
+          "title": "マモリー道場：建設における精密作業のためのロボットポリシーとしての汎用大規模言語モデルの評価",
+          "link": "https://arxiv.org/abs/2612.42551",
+          "source": "arXiv",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "summary": "建設作業におけるミリメートル単位の精密配置タスクにおいて、タスク特化型のデモンストレーションなしで汎用大規模言語モデル（LLM）がロボット制御にどの程度寄与するかを評価した。Claude Opus 5.6は専門的な学習ポリシーを大きく上回る精度でレンガの正確な配置を達成し、精密建設への応用可能性を示した。",
+          "impactScore": 8,
+          "imageUrl": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+        },
+        {
+          "title": "CRANE：VLMエージェント、1台の手首カメラ、物体ごとの1つのデモによるトレーニング不要のロボットマニピュレーション",
+          "link": "https://arxiv.org/abs/2612.42946",
+          "source": "arXiv",
+          "publishedAt": "2026-12-29T05:00:00.000Z",
+          "summary": "市販の視覚言語モデル（VLM）とエージェントハーネスを組み合わせ、シーンごとのファインチューニングや追加の外部センサーなしでロボットを制御する「CRANE」を提案する。物体ごとに1つのデモと手首カメラの映像のみで動作し、異なるロボットアームや新しい環境へもトレーニング不要で迅速に移転可能であることを実証した。",
+          "impactScore": 8,
+          "imageUrl": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+        }
+      ],
+      "ビジネス・投資・経済": [
+        {
+          "title": "2026年の10億ドル超のロボット工学資金調達案件10選",
+          "link": "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/",
+          "source": "The Robot Report",
+          "publishedAt": "2026-12-29T22:19:22.000Z",
+          "summary": "WaymoやZiplineをはじめ、Physical IntelligenceやNEURA Roboticsなど、2026年に実施されたロボット関連の巨額資金調達案件のうち10件がそれぞれ10億ドルを超えた。物理AIや自律走行、ヒューマノイド領域への投資熱が引き続き極めて高い水準にあることを示している。",
+          "impactScore": 8,
+          "imageUrl": ""
+        }
+      ]
+    },
+    "otherArticles": [
+      {
+        "title": "Mysterious new viruses reveal a missing link in evolution",
+        "link": "https://www.sciencedaily.com/releases/2026/11/261122060334.htm",
+        "source": "ScienceDaily Robotics",
+        "publishedAt": "2026-11-23T10:45:53.000Z"
+      },
+      {
+        "title": "People are taking an unapproved weight-loss drug. AI found something surprising",
+        "link": "https://www.sciencedaily.com/releases/2026/10/261020085018.htm",
+        "source": "ScienceDaily Robotics",
+        "publishedAt": "2026-10-22T02:37:01.000Z"
+      },
+      {
+        "title": "Scientists discovered the brain doesn't make decisions the way we thought",
+        "link": "https://www.sciencedaily.com/releases/2026/07/260712011757.htm",
+        "source": "ScienceDaily Robotics",
+        "publishedAt": "2026-07-13T12:12:27.000Z"
+      },
+      {
+        "title": "Human Stories Behind the Robot: from bold ideas to real-world impact",
+        "link": "https://robohub.org/human-stories-behind-the-robot-from-bold-ideas-to-real-world-impact/",
+        "source": "Robohub",
+        "publishedAt": "2026-11-23T12:32:08.000Z"
+      },
+      {
+        "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+        "link": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-29T19:06:07.000Z"
+      },
+      {
+        "title": "Hacker steals code from two of Google's Gemini AI models",
+        "link": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-29T17:35:23.000Z"
+      },
+      {
+        "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+        "link": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-29T14:02:07.000Z"
+      },
+      {
+        "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+        "link": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-29T11:00:10.000Z"
+      },
+      {
+        "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+        "link": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-29T10:16:13.000Z"
+      },
+      {
+        "title": "Amazon's Health AI points out potential security flaws in its own code",
+        "link": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-29T10:01:39.000Z"
+      },
+      {
+        "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+        "link": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+        "source": "The Decoder",
+        "publishedAt": "2026-12-29T09:35:14.000Z"
+      },
+      {
+        "title": "Runtime policy changes: Where should mission revalidation live in a ROS 2 architecture?",
+        "link": "https://discourse.openrobotics.org/t/runtime-policy-changes-where-should-mission-revalidation-live-in-a-ros-2-architecture/61584",
+        "source": "ROS Discourse",
+        "publishedAt": "2026-12-29T15:19:18.000Z"
+      },
+      {
+        "title": "Trust Rules as Explicit MPC: Three Thresholds Match Receding-Horizon Control of Drone Search Fleets",
+        "link": "https://arxiv.org/abs/2612.41474",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "LyapEvolve: Recursive LLM Self-Improvement via Feedback Prompting for Lyapunov-Based Control Synthesis",
+        "link": "https://arxiv.org/abs/2612.41600",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "Nonlinear Periodic Dynamics of Magnetic Soft Robotic Structures via Discrete Differential Geometry and Harmonic Balance Method",
+        "link": "https://arxiv.org/abs/2612.41612",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "3DProgramWorld: Learning Programmatic World Models for Dense 3D Dynamics",
+        "link": "https://arxiv.org/abs/2612.41623",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "SHARC-Drive: Hardware-Aware Simulation for Real-Time Autonomous Driving",
+        "link": "https://arxiv.org/abs/2612.41626",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "Khronos-2: Lifelong Spatio-Temporal Metric-Semantic SLAM with Bounded Memory",
+        "link": "https://arxiv.org/abs/2612.41628",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "HippoMapping: A Hippocampal-Inspired Cognitive Mapping",
+        "link": "https://arxiv.org/abs/2612.41645",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "Uni-MemRSI: Recursive Self-Improvement through Generalizable Memory for Robot-Use Agents",
+        "link": "https://arxiv.org/abs/2612.41662",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "Kinematic Spectral Preview: Compact Curvature Encoding for Learning-Based Path Tracking in Automated Driving",
+        "link": "https://arxiv.org/abs/2612.41685",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "ActMVS++: Online Monocular Active Reconstruction with Accurate Pose Estimation and Hierarchical Planning",
+        "link": "https://arxiv.org/abs/2612.41688",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "FieldDrive: Field-Guided One-Step Trajectory Generation and Reward Optimization for Autonomous Driving",
+        "link": "https://arxiv.org/abs/2612.41799",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "TRIAD: A Tri-Layer Embodied Knowledge Graph for Precondition-Grounded Long-Horizon Planning",
+        "link": "https://arxiv.org/abs/2612.41839",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "DIVE-Mapping: Metric-Divergence-Guided Large-Scale Multi-Session LiDAR Mapping",
+        "link": "https://arxiv.org/abs/2612.41852",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "JoyBench 1.0: A Benchmark and Paired Egocentric Dataset for Long-Horizon Robotic Manipulation",
+        "link": "https://arxiv.org/abs/2612.41875",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "ImiAgent: Geometry-Grounded Agentic Imitation for Robotic Manipulation",
+        "link": "https://arxiv.org/abs/2612.41945",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "Don't Wait for the Brain: Latency-Aware Plan Prefetching and Re-grounding for Hierarchical VLA Agents",
+        "link": "https://arxiv.org/abs/2612.41960",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "Decoupled Counterfactual Action Distillation: Resolving the Debiasing-Manipulation Conflict in Vision-Language-Action Models",
+        "link": "https://arxiv.org/abs/2612.41990",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "Feather-Inspired Capacitive Sensing of Airflow and Wing Kinematics for Flapping-Wing Aerial Vehicles",
+        "link": "https://arxiv.org/abs/2612.41999",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "Impact of Viewpoint Optimality and Localization Accuracy on UAV-based 3D Gaussian Splatting",
+        "link": "https://arxiv.org/abs/2612.42018",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "Teaching World Action Models to Put the Future into Words",
+        "link": "https://arxiv.org/abs/2612.42047",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "Coordinated Articulated Object Loco-Manipulation with Terrain-Aware Reinforcement Learning",
+        "link": "https://arxiv.org/abs/2612.42070",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "Residual Reinforcement Learning for Policy Optimization in Dual-Arm Cooperative Manipulation",
+        "link": "https://arxiv.org/abs/2612.42096",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "Why Did You Do That? The Role of Explanations for Proactive Robots",
+        "link": "https://arxiv.org/abs/2612.42122",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "PRISM: A Gait-Preserving Fourier Motion Prior for Quadrupedal Locomotion on Complex Terrain",
+        "link": "https://arxiv.org/abs/2612.42141",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "Lightweight Causal Temporal Modeling for Online Phase and Step Recognition in Robot-Assisted Radical Prostatectomy",
+        "link": "https://arxiv.org/abs/2612.42174",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "TrajScale-VLA: Trajectory Aligned Scale Autoregressive Action Generation for Vision-Language-Action Models",
+        "link": "https://arxiv.org/abs/2612.42222",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "EvoPMG-Nav: Recursive Self-Improvement for Navigation over Physical Memory Graphs",
+        "link": "https://arxiv.org/abs/2612.42242",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "Steering to Arrive on Time: Time-Aware Guiding Vector Fields",
+        "link": "https://arxiv.org/abs/2612.42298",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "DexHarness: Harness Learning for Dexterous Manipulation",
+        "link": "https://arxiv.org/abs/2612.42300",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "What a Fool Believes: Characterizing Plausible Environments from Weak Sensing Histories",
+        "link": "https://arxiv.org/abs/2612.42372",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "Learning Task-Relevant Gaze for Robust Visual Navigation",
+        "link": "https://arxiv.org/abs/2612.42457",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "Rank-JEPA: Relative Action Scoring with Latent Prediction Differences",
+        "link": "https://arxiv.org/abs/2612.42507",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "RoboTisan: Robotic English-Wheel Forming with Vision-Language Planning and Online Adaptation",
+        "link": "https://arxiv.org/abs/2612.42508",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "Narua-0: An Agentic-Native Model for Embodied Navigation",
+        "link": "https://arxiv.org/abs/2612.42510",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "ThinkBackVLA: Reason What Broke, Return to the Familiar for Retraining-Free Adaptation to Compound Mid-Task Changes",
+        "link": "https://arxiv.org/abs/2612.42533",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "Physics-Based Actuator Digital Twins for Predicting Joint Motion and Drive Current Across Payloads",
+        "link": "https://arxiv.org/abs/2612.42625",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "Actuator Digital Twins for High-Speed Robot Trajectory Optimization",
+        "link": "https://arxiv.org/abs/2612.42644",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "When Can Local Planning Replace Search in World Models?",
+        "link": "https://arxiv.org/abs/2612.42714",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "ReFlex: Real-Time Failure Monitoring and Pose-Adaptive Recovery Across Tasks",
+        "link": "https://arxiv.org/abs/2612.42731",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "POINSOT: A Five-Point View of Simulation-Only Training for Humanoid Loco-Manipulation",
+        "link": "https://arxiv.org/abs/2612.42774",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "Shortcutting Revisited: Improved Sampling and Irreplaceable Optimality",
+        "link": "https://arxiv.org/abs/2612.42786",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "Scenario-Driven Post-Training of End-to-End Autonomous Driving Models via Dual-Source Trajectory Distillation",
+        "link": "https://arxiv.org/abs/2612.42813",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "LazyRUA: Why Plan Again When You Can Act?",
+        "link": "https://arxiv.org/abs/2612.42814",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "MELT: Multiscale Point Tokens for Zero-Shot Sim-to-Real Pick-and-Place",
+        "link": "https://arxiv.org/abs/2612.42819",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "Dive2Sky: Onboard Closure for Agent-Operated Aerial Manipulation",
+        "link": "https://arxiv.org/abs/2612.42826",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "TerraCon: A Terrain Constraint-Annotated Human Locomotion Dataset for Assistive Robotics",
+        "link": "https://arxiv.org/abs/2612.42830",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "Feel2Improve: Understanding RL Refinement of Visuotactile Diffusion Policies",
+        "link": "https://arxiv.org/abs/2612.42851",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "Interpretable Behavior Planning for Long-Tail Urban Driving",
+        "link": "https://arxiv.org/abs/2612.42854",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "DriveMem: Graph Memory for Experience-Guided Trajectory Selection in Autonomous Driving",
+        "link": "https://arxiv.org/abs/2612.42869",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "Unsupervised Vision-Action Misbehavior Detection for Iterative Cleaning of Training Data in Autonomous Driving",
+        "link": "https://arxiv.org/abs/2612.42905",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "AnchorWAM: Imagining Key Events for Faster and Reliable Robotic Manipulation",
+        "link": "https://arxiv.org/abs/2612.42918",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "Agentic Iterative Training of Driving Controllers on Imperfect Behaviors",
+        "link": "https://arxiv.org/abs/2612.42925",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "TACER: Verified 3D Tabletop Scene Generation for Simulation and Interaction",
+        "link": "https://arxiv.org/abs/2612.42928",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "Do Embodied In-Context Learners Infer Physics from Demonstrations?",
+        "link": "https://arxiv.org/abs/2612.42983",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "What Makes Robot Motion Hesitant? Producing and Perceiving Hesitancy in Robotic Manipulators",
+        "link": "https://arxiv.org/abs/2612.43010",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "MidRobo: Verifiable Data Synthesis and Mid-Training for Embodied Coding Agents",
+        "link": "https://arxiv.org/abs/2612.43021",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      },
+      {
+        "title": "A Native MATLAB Toolkit for the Robolink CoDrone EDU: Serial Protocol Driver, Flight Interface, and Mission Planner",
+        "link": "https://arxiv.org/abs/2612.43051",
+        "source": "arXiv",
+        "publishedAt": "2026-12-29T05:00:00.000Z"
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "trends": [
       "AIを活用した3D設計や自動化プロセスの効率化が進み、開発から動作検証までの敷居が急速に下がっています。",
@@ -14882,570 +15413,6 @@
         "link": "https://arxiv.org/abs/2611.32409",
         "source": "arXiv",
         "publishedAt": "2026-11-25T05:00:00.000Z"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-25",
-    "trends": [
-      "人型ロボットの多様な分野での実用化と社会実装が加速しており、投資や政策支援も活発化しています。",
-      "物理AIの基盤技術として、高効率なエッジAIプロセッサ、革新的なソフトロボティクス材料、生体模倣型ロボットなどの研究開発が進化しています。",
-      "物流、製造、サービスといった産業分野において、AIを活用した自動化ソリューションの導入が拡大し、具体的な効率改善成果を上げています。"
-    ],
-    "categories": {
-      "論文・技術研究": [
-        {
-          "title": "生きたヒトのニューロンで思考を助ける人型ロボットを開発",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb0lwQW9la3BkOWdqTUpwU21IM0RWN09QSVlzTGtXNmxwdlRqY3RsVFdWd0psT1dTR3phWENpTHJGeFVWQnc3WU9ZYmNuWDBHU2hyNE8yTmE3Qng3dW1oOV8yNW1zMTd3dU9TTU9vMkVETkR6cThXanQ4VlI5VmRIRzVTSDg3dXBhR2drSDV4X2pxYnlaMU9RblhKaWV6dzJrUHJsVVVaQ09lUQ?oc=5",
-          "source": "NBC News",
-          "publishedAt": "2026-11-25T01:35:52.000Z",
-          "summary": "研究室が生きたヒトのニューロンを用いた人型ロボットを開発しました。これは、ロボットの「思考」を支援する画期的な試みであり、生物学とロボティクスを融合した物理AIの新たな可能性を示しています。",
-          "impactScore": 10,
-          "imageUrl": ""
-        },
-        {
-          "title": "消費電力10W以下でロボット制御を完結、SiMa.aiがエッジAIデモを披露",
-          "link": "https://monoist.itmedia.co.jp/mn/articles/2611/25/news038.html",
-          "source": "MONOist",
-          "publishedAt": "2026-11-24T21:00:00.000Z",
-          "summary": "SiMa.aiは、消費電力10W以下でロボット制御やVLM（Visual Language Model）を処理できるフィジカルAIプロセッサのデモを実施しました。これは、エッジAIの高性能化と省電力化が、自律移動ロボットや組込みAIシステムの普及を加速させる可能性を示しています。",
-          "impactScore": 8,
-          "imageUrl": "https://image.itmedia.co.jp/mn/articles/2611/25/cover_news038.jpg"
-        },
-        {
-          "title": "MIT、生きた筋肉細胞で泳ぎ操縦可能な極小ロボットを開発",
-          "link": "https://www.sciencedaily.com/releases/2026/10/261022081308.htm",
-          "source": "ScienceDaily Robotics",
-          "publishedAt": "2026-10-23T10:33:56.000Z",
-          "summary": "MITの研究者が、生きた筋肉細胞を動力源とし、光に反応して泳ぎ操縦できる極薄のロボットを開発しました。このブレイクスルーは、自己修復能力を持つ極小バイオハイブリッドロボットが、従来の機械では困難な繊細な環境を探索する道を拓くものです。",
-          "impactScore": 9,
-          "imageUrl": "https://www.sciencedaily.com/images/1920/soft-robot-that-can-flap-through-water.webp"
-        },
-        {
-          "title": "生物のように這い、歩き、掘る新素材を開発",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261121221137.htm",
-          "source": "ScienceDaily Robotics",
-          "publishedAt": "2026-11-24T00:05:29.000Z",
-          "summary": "科学者たちが、自らの内部エネルギーで這ったり、歩いたり、掘ったりできる画期的な素材を開発しました。これは自律型ソフトロボットの新世代を切り開く可能性があり、工学の長年の原則に挑戦する発見です。",
-          "impactScore": 8,
-          "imageUrl": "https://www.sciencedaily.com/images/1920/chain-of-rods-digging.webp"
-        },
-        {
-          "title": "FAWの具現化AIロボット、試作工場で90%以上の把持成功率を達成",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOa056SzVGQl95QzM1YXl1alZ3UVJDOE9wcWo1VlkxbkVNMjZTckVhVmQ3M1p4WXFRTWJDeDcwMG4xUWhMeUlmZG9GRUpMODlEOGJJeDE3c19CRGkycTJwZWQtYmtnUUxtQ2U2ZTJzVV9wSHJRbFI5SFU1NU53THdtUFhUaXBwd3VzTzVtNzBPUXpFdk9OOG9HTFQ0V1BESVZnd0x0WVhuV1dGRjhPWkxDQzg1ZGg4NG8yWWNKSzB5TlhFcWpkN2VhY3ltakJhVGpVRUJMZ0tEeVhkUQ?oc=5",
-          "source": "Gasgoo",
-          "publishedAt": "2026-11-24T05:26:45.000Z",
-          "summary": "FAW（中国第一汽車集団）が開発した具現化AIロボットが、試作工場でのテストにおいて90%以上の把持（グリッピング）成功率を達成しました。この成果は、製造現場におけるロボットの精密な操作能力と信頼性の向上を示しており、産業用ロボットの導入を加速させるでしょう。",
-          "impactScore": 8,
-          "imageUrl": ""
-        },
-        {
-          "title": "重積載AMRの傾斜路昇降向けROS 2 / Gazeboスタック「Ramp Autonomy」を公開",
-          "link": "https://discourse.openrobotics.org/t/ramp-autonomy-a-ros-2-gazebo-stack-for-ramp-ascent-and-descent-on-a-loaded-amr/60220",
-          "source": "ROS Discourse",
-          "publishedAt": "2026-11-24T13:58:42.000Z",
-          "summary": "ROS 2とGazeboを活用した、重積載AMR（自律移動ロボット）が傾斜路を安全に昇降するためのソフトウェアスタック「Ramp Autonomy」がオープンソース化されました。これは、複雑な地形でのAMRのナビゲーション課題解決に貢献し、多様な環境でのロボット導入を促進します。",
-          "impactScore": 7,
-          "imageUrl": "https://us1.discourse-cdn.com/flex022/uploads/ros/original/3X/e/2/e2580bc2d1e3398c20399c8735572f973453b1a4.png"
-        },
-        {
-          "title": "Benewake NOVA20 LiDAR：ロボットが20チャネルの距離データから何を知るか",
-          "link": "https://discourse.openrobotics.org/t/benewake-nova20-in-action-what-can-20-channels-of-distance-data-tell-a-robot/60202",
-          "source": "ROS Discourse",
-          "publishedAt": "2026-11-24T06:29:59.000Z",
-          "summary": "Benewakeの20チャネルLiDAR「NOVA20」とESP32を統合し、リアルタイムで距離データを可視化するプロジェクトが紹介されました。このLiDARは、ロボットの障害物回避や空間認識において重要な役割を果たし、組み込み型認識システムの開発に役立つ実践的なリファレンスとなります。",
-          "impactScore": 7,
-          "imageUrl": "https://us1.discourse-cdn.com/flex022/uploads/ros/original/3X/c/2/c28155245bcdf2dfaad4bcd1114619cf51aeae37.jpeg"
-        }
-      ],
-      "実用・社会実装": [
-        {
-          "title": "露宇宙機関ロスコスモス、人型ロボット「Teledroid」をプログレスMS-36に搭載し打ち上げ",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQzZrX1VDOFluOGltZ2R0N016ZC1jRHE0V19VMWxRN3o0QWFTQlA4cXVaNnlSM0E1ZmlITGhKNm16cHBaVDJBWlhDRzJiOXNSbVZONGV3U25VR1FKQjIyZ2tlRXpDUjFvY1hRSk5YdDZMYWlVQXplVFpjd044ZUd2NnhzaEk4amhjbmxB?oc=5",
-          "source": "Unite.AI",
-          "publishedAt": "2026-11-24T13:04:03.000Z",
-          "summary": "ロシアの宇宙機関ロスコスモスは、人型ロボット「Teledroid」を搭載した補給船プログレスMS-36を打ち上げました。宇宙空間における人型ロボットの実証は、将来の宇宙ミッションや基地建設において、人間の代わりに危険な作業を行うロボットの可能性を大きく広げます。",
-          "impactScore": 9,
-          "imageUrl": ""
-        },
-        {
-          "title": "韓国で初となる人型ロボットによる生体動物外科手術支援を実施",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZGxqeHZlR0xzSy10bWJ5czBlNW1YM1ZBWHdNczBlcVpjWWhfdlBwY1hkYjZqTmxjeTA3MEh5VWc0aFdrYUpyQWQxME5zSG9Na19sOXRYMTRYMW9RSHROT3hUc1FfdzRpRlRma3I0X19vbDAzN1BITjU5dEFfUTdHUDFHTm56cnlfcFRlaWtRdkF3NVJKaG4yQXRXRXdaLUQ4OXVvNA?oc=5",
-          "source": "Seoul Economic Daily",
-          "publishedAt": "2026-11-25T00:02:55.000Z",
-          "summary": "韓国で人型ロボットが外科医を支援する、初の生体動物を用いた手術試験が実施されました。これは医療分野における人型ロボットの応用可能性を示す重要な一歩であり、将来的には手術の精度向上や医師の負担軽減に貢献することが期待されます。",
-          "impactScore": 9,
-          "imageUrl": ""
-        },
-        {
-          "title": "マツダ、新KDセンターを公開 — MujinのAGVとダイフク自動倉庫で処理能力5倍へ",
-          "link": "https://monoist.itmedia.co.jp/mn/articles/2611/25/news039.html",
-          "source": "MONOist",
-          "publishedAt": "2026-11-24T21:30:00.000Z",
-          "summary": "マツダが広島港出島地区に新設した「マツダKDセンター」を公開し、MujinのAGVとダイフクの自動倉庫を組み合わせることで処理能力を従来の約5倍に向上させたと発表しました。現場人員の半減を目指し、持続可能な物流現場の実現に向けた先進的な自動化事例となります。",
-          "impactScore": 8,
-          "imageUrl": "https://image.itmedia.co.jp/mn/articles/2611/25/cover_news039.jpg"
-        },
-        {
-          "title": "YYForce、NVIDIA技術を活用したホテルコンシェルジュ向け人型ロボットを発表",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOVFqR2V1YzJ4NEZsTEk1ZTBBZjF4MEZLTnoyeXRQZGNNWVBwR2tPSDd3YVpOMVBUMWFJY3AyRlVtT3pMRnNVZlluMUlfRDhtSUs2cm5XaHo1LTVGSTQ0dU9ySjBPNThWRnF6X3BiTjBTbHIwdHpuYmdwdUZ3VVg3dlNKR1dqcm13WEptbDdiMTktMWtjZll4R1ZOSHJfMXRXTW9z?oc=5",
-          "source": "Yahoo Finance",
-          "publishedAt": "2026-11-24T15:28:08.000Z",
-          "summary": "YYForceがNVIDIAの技術を採用したホテルコンシェルジュ向け人型ロボットを発表しました。これはサービス業における人型ロボットの具体的な導入事例であり、顧客体験の向上と業務効率化への貢献が期待されます。",
-          "impactScore": 7,
-          "imageUrl": ""
-        }
-      ],
-      "ビジネス・投資・経済": [
-        {
-          "title": "SoftBank、Marc Raibert氏のRobotics and AI Instituteを買収",
-          "link": "https://www.therobotreport.com/softbank-acquires-marc-raiberts-robotics-and-ai-institute/",
-          "source": "The Robot Report",
-          "publishedAt": "2026-11-24T14:48:57.000Z",
-          "summary": "SoftBankが、ボストン・ダイナミクスを設立したMarc Raibert氏のRobotics and AI Instituteを買収しました。これによりSoftBankのロボティクスポートフォリオが拡大し、マサチューセッツ州とスイスで24の職を募集するなど、ロボット研究開発への大規模な投資と人材獲得を示しています。",
-          "impactScore": 9,
-          "imageUrl": "https://www.therobotreport.com/wp-content/uploads/2026/11/softbank-acquires-rai.jpg"
-        },
-        {
-          "title": "中国の人型ロボット関連株、政府政策と量産加速で1日で100億元超の資金流入",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sRjR1dFljbWxLM3BtV0ZYbHl5ME5PQzFhMm10NG9wSkIySHMxdTQ1QjRQMWdWNlFKLVVtZnJhTktrLWdORjBzVU1hajBCeHVUZjBVRG9YMEhPX3hFZWo4OTFubDFQa2Y2di1TQk9MeG05bWUyMVE?oc=5",
-          "source": "BigGo Finance",
-          "publishedAt": "2026-11-24T00:26:38.000Z",
-          "summary": "中国の人型ロボット関連銘柄が、政府の政策支援と量産化加速への期待から、一日で100億元（約2000億円）を超える資金流入を記録しました。これは中国政府が人型ロボット産業を国家戦略として重視し、大規模な投資を促進していることを示しています。",
-          "impactScore": 8,
-          "imageUrl": ""
-        },
-        {
-          "title": "トルコ政府、国内の人型ロボット開発にプロジェクト予算の50%を補助する公募を開始",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRGFrcE54RXpuRDRodHR3Z19DMGE1SGVpd2FfZG5pUmF4V0hoZW5aSzYtTTJoR2c0Z0cyeXJSZkZULU5BNWV4cVNVZ0pQR1RuZ1hYV0VsQ2Y0RzB2bmIyRGM2VS1xLXhpX0pNZGtjWVJvUHVRTXpEbl9ZenVaWTFQdnN4algxUTBnS3lpelFlUQ?oc=5",
-          "source": "Unite.AI",
-          "publishedAt": "2026-11-23T10:25:04.000Z",
-          "summary": "トルコ政府が、国内の人型ロボット開発プロジェクトに対し、その予算の最大50%を補助する公募を開始しました。これは、国家的な技術力向上と産業育成を目指すもので、トルコにおけるロボティクス分野の発展を強力に後押しするでしょう。",
-          "impactScore": 7,
-          "imageUrl": ""
-        },
-        {
-          "title": "日本、2026年の人型ロボット再始動：HRPの遺産から工場現場へ",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOamQwUHV6TmFUY21lUTJlRTRvTXRpQzZKckZFemJ4S05Pa0x5RzZwV2xqRVV4dkZPay04WFB6ejEyOFppbTBrRWxGS3FHdlBjWEV2RVc5Rmlla01hbDAwUmxqMm92SHRFaGg0c3FQLW1vNHNzRnp5U0VVMGNacmpObVd5REhTR2dSXzJNTHRnOFFNSE9YM1J2U2NtTm5NWXl3STJvUVhJWUhFU2s5OTN2OFYwT2s?oc=5",
-          "source": "AI Insider",
-          "publishedAt": "2026-11-25T03:00:08.000Z",
-          "summary": "日本が2026年に人型ロボット開発を本格的に再始動し、HRPシリーズの技術的遺産を工場現場での実用化へと繋げる動きが報じられました。これは、労働力不足が深刻化する日本において、人型ロボットが産業の競争力強化と社会課題解決の鍵となる可能性を示しています。",
-          "impactScore": 7,
-          "imageUrl": ""
-        },
-        {
-          "title": "XPeng、AI Day 2026で人型ロボットと物理AIの進歩を公開予定",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNamFBR3F5clM4aHpFRnRQY0ZsUnJpcUNfaGJZN1ZyYjg3YlVXbGVwTFJINWRTUG5tNHBlSzNpWWFVb2VPWVlNcVhKSWE1QTEtMEp0dDVXeW13X3BjSWpmQU5fUzlib3NIX1BjdGk1cFRhR3dnaWh2cnMxT0E2bjk0ZDZyQk5SUDFwdnlxTUdaeGZFVUg2c05wSzFZc2hGSXpuckJ4bVNLMjA4aXdEZDJaOUNtck1fYmJNcGJvS3FvaEstVmtlM1FnMg?oc=5",
-          "source": "Robotics & Automation News",
-          "publishedAt": "2026-11-23T15:41:51.000Z",
-          "summary": "中国の電気自動車メーカーXPengが、AI Day 2026で人型ロボットと物理AIの最新技術を発表する予定です。これは、同社が自動車以外の分野でもAIとロボティクスの統合を進め、未来のモビリティとインテリジェンスへの野心を示していることを表します。",
-          "impactScore": 7,
-          "imageUrl": ""
-        }
-      ]
-    },
-    "otherArticles": [
-      {
-        "title": "CO2固定の合成炭酸カルシウムでPVC材料　レザー製品化",
-        "link": "https://monoist.itmedia.co.jp/mn/articles/2611/25/news023.html",
-        "source": "MONOist",
-        "publishedAt": "2026-11-25T04:00:00.000Z"
-      },
-      {
-        "title": "現役組み込み技術者による「GitHub Copilot」活用法／続・マツダの新物流拠点",
-        "link": "https://monoist.itmedia.co.jp/mn/articles/2611/25/news051.html",
-        "source": "MONOist",
-        "publishedAt": "2026-11-25T01:30:00.000Z"
-      },
-      {
-        "title": "複雑化する車内ネットワークをどう変える？　アナログ・デバイセズが示す3つの技術",
-        "link": "https://monoist.itmedia.co.jp/mn/articles/2611/25/news028.html",
-        "source": "MONOist",
-        "publishedAt": "2026-11-25T01:00:00.000Z"
-      },
-      {
-        "title": "設計者がAIに求めるのはCAD操作だけじゃない――SOLIDWORKS AIが目指す課題解決",
-        "link": "https://monoist.itmedia.co.jp/mn/articles/2611/25/news005.html",
-        "source": "MONOist",
-        "publishedAt": "2026-11-25T00:00:00.000Z"
-      },
-      {
-        "title": "半導体後工程の基礎工事「ダイボンディング」　超精密実装の仕組みと重要性",
-        "link": "https://monoist.itmedia.co.jp/mn/articles/2611/25/news010.html",
-        "source": "MONOist",
-        "publishedAt": "2026-11-24T23:00:00.000Z"
-      },
-      {
-        "title": "アルプスアルパイン、東海理化、日本精機が共同購買　将来的な事業連携も視野に",
-        "link": "https://monoist.itmedia.co.jp/mn/articles/2611/25/news050.html",
-        "source": "MONOist",
-        "publishedAt": "2026-11-24T22:30:00.000Z"
-      },
-      {
-        "title": "現役組み込みエンジニアが考える「GitHub Copilot」の使いどころと検証の実際",
-        "link": "https://monoist.itmedia.co.jp/mn/articles/2611/25/news009.html",
-        "source": "MONOist",
-        "publishedAt": "2026-11-24T22:00:00.000Z"
-      },
-      {
-        "title": "明治が市乳製造にAI計画立案を導入、稼働直数を最大約17％削減へ",
-        "link": "https://monoist.itmedia.co.jp/mn/articles/2611/24/news059.html",
-        "source": "MONOist",
-        "publishedAt": "2026-11-24T07:00:00.000Z"
-      },
-      {
-        "title": "NVIDIAのCEOにジェンスン・フアン氏が復帰、「国家安全保障上のリスクはない」",
-        "link": "https://monoist.itmedia.co.jp/mn/articles/2611/24/news050.html",
-        "source": "MONOist",
-        "publishedAt": "2026-11-24T06:30:00.000Z"
-      },
-      {
-        "title": "トヨタの遺伝子解析技術を活用した育種向け試薬をタカラバイオが発売",
-        "link": "https://monoist.itmedia.co.jp/mn/articles/2611/24/news029.html",
-        "source": "MONOist",
-        "publishedAt": "2026-11-24T06:00:00.000Z"
-      },
-      {
-        "title": "Video Friday: Quadruped Robot Solves Giant Rubik’s Cube by Itself",
-        "link": "https://spectrum.ieee.org/video-friday-rubiks-cube-robot",
-        "source": "IEEE Spectrum",
-        "publishedAt": "2026-10-23T15:30:02.000Z"
-      },
-      {
-        "title": "Robotics Summit 2027 opens call for speakers",
-        "link": "https://www.therobotreport.com/robotics-summit-2027-opens-call-for-speakers/",
-        "source": "The Robot Report",
-        "publishedAt": "2026-11-24T18:03:37.000Z"
-      },
-      {
-        "title": "A tiny defect in a crystal reveals a big quantum surprise",
-        "link": "https://www.sciencedaily.com/releases/2026/10/261022081302.htm",
-        "source": "ScienceDaily Robotics",
-        "publishedAt": "2026-10-23T10:22:55.000Z"
-      },
-      {
-        "title": "This tiny organism can shrink to one quarter its size in milliseconds",
-        "link": "https://www.sciencedaily.com/releases/2026/09/260918024812.htm",
-        "source": "ScienceDaily Robotics",
-        "publishedAt": "2026-09-19T11:39:22.000Z"
-      },
-      {
-        "title": "Scientists turn DNA into a memory device that uses 100x less power",
-        "link": "https://www.sciencedaily.com/releases/2026/08/260816044853.htm",
-        "source": "ScienceDaily Robotics",
-        "publishedAt": "2026-08-17T08:06:45.000Z"
-      },
-      {
-        "title": "Alan Turing's biggest AI assumption may have been wrong",
-        "link": "https://www.sciencedaily.com/releases/2026/07/260713084850.htm",
-        "source": "ScienceDaily Robotics",
-        "publishedAt": "2026-07-14T03:12:35.000Z"
-      },
-      {
-        "title": "Robot Talk Episode 167 – Automating construction, with Jan Petrš",
-        "link": "https://robohub.org/robot-talk-episode-167-automating-construction-with-jan-petrs/",
-        "source": "Robohub",
-        "publishedAt": "2026-10-23T11:43:25.000Z"
-      },
-      {
-        "title": "Intermittent swimming promotes the energy efficiency of fish-like robot movements",
-        "link": "https://robohub.org/intermittent-swimming-promotes-the-energy-efficiency-of-fish-like-robot-movements/",
-        "source": "Robohub",
-        "publishedAt": "2026-08-17T13:00:27.000Z"
-      },
-      {
-        "title": "Anthropic turns Claude Artifacts into standalone desktop apps for macOS and Windows",
-        "link": "https://the-decoder.com/anthropic-turns-claude-artifacts-into-standalone-desktop-apps-for-macos-and-windows/",
-        "source": "The Decoder",
-        "publishedAt": "2026-11-24T20:42:29.000Z"
-      },
-      {
-        "title": "Anthropic tops 700 million monthly MCP SDK downloads and expands the protocol for more autonomous AI agents",
-        "link": "https://the-decoder.com/anthropic-tops-700-million-monthly-mcp-sdk-downloads-and-expands-the-protocol-for-more-autonomous-ai-agents/",
-        "source": "The Decoder",
-        "publishedAt": "2026-11-24T19:23:41.000Z"
-      },
-      {
-        "title": "Novartis CEO says AI will shave four years off drug development, not cure all disease",
-        "link": "https://the-decoder.com/novartis-ceo-says-ai-will-shave-four-years-off-drug-development-not-cure-all-disease/",
-        "source": "The Decoder",
-        "publishedAt": "2026-11-24T18:01:55.000Z"
-      },
-      {
-        "title": "OpenAI o1 co-creator Noam Brown urges promising students to drop out as AI enters a \"very steep rate of progress\"",
-        "link": "https://the-decoder.com/openai-o1-co-creator-noam-brown-urges-promising-students-to-drop-out-as-ai-enters-a-very-steep-rate-of-progress/",
-        "source": "The Decoder",
-        "publishedAt": "2026-11-24T17:58:44.000Z"
-      },
-      {
-        "title": "Anthropic researcher stands by his AI-assisted Riemann proof but owns up to \"stupid things\" in the rollout",
-        "link": "https://the-decoder.com/anthropic-researcher-stands-by-his-ai-assisted-riemann-proof-but-owns-up-to-stupid-things-in-the-rollout/",
-        "source": "The Decoder",
-        "publishedAt": "2026-11-24T14:28:41.000Z"
-      },
-      {
-        "title": "Dozens of insiders say OpenAI and Anthropic's unreleased models have outgrown their safety measures",
-        "link": "https://the-decoder.com/dozens-of-insiders-say-openai-and-anthropics-unreleased-models-have-outgrown-their-safety-measures/",
-        "source": "The Decoder",
-        "publishedAt": "2026-11-24T14:02:31.000Z"
-      },
-      {
-        "title": "German researchers call for computer science to reinvent itself as \"Computer and AI Science\"",
-        "link": "https://the-decoder.com/german-researchers-call-for-computer-science-to-reinvent-itself-as-computer-and-ai-science/",
-        "source": "The Decoder",
-        "publishedAt": "2026-11-24T12:30:49.000Z"
-      },
-      {
-        "title": "Anthropic's Claude Ship lets AI agents review, fix, and approve pull requests on their own",
-        "link": "https://the-decoder.com/anthropics-claude-ship-lets-ai-agents-review-fix-and-approve-pull-requests-on-their-own/",
-        "source": "The Decoder",
-        "publishedAt": "2026-11-24T11:26:23.000Z"
-      },
-      {
-        "title": "Preparing for FINAL Kilted sync and patch release 2026-11-30",
-        "link": "https://discourse.openrobotics.org/t/preparing-for-final-kilted-sync-and-patch-release-2026-11-30/60246",
-        "source": "ROS Discourse",
-        "publishedAt": "2026-11-25T04:37:12.000Z"
-      },
-      {
-        "title": "This Week at Open Robotics Headquarters (2026-11-16)",
-        "link": "https://discourse.openrobotics.org/t/this-week-at-open-robotics-headquarters-2026-11-16/60244",
-        "source": "ROS Discourse",
-        "publishedAt": "2026-11-25T01:29:51.000Z"
-      },
-      {
-        "title": "ROS PMC Minutes for November 24, 2026",
-        "link": "https://discourse.openrobotics.org/t/ros-pmc-minutes-for-november-24-2026/60237",
-        "source": "ROS Discourse",
-        "publishedAt": "2026-11-24T17:23:09.000Z"
-      },
-      {
-        "title": "Technical Co-Founder (ROS 2 / PX4 / Swarm Autonomy) — Validated Defense-Tech Pipeline",
-        "link": "https://discourse.openrobotics.org/t/technical-co-founder-ros-2-px4-swarm-autonomy-validated-defense-tech-pipeline/60235",
-        "source": "ROS Discourse",
-        "publishedAt": "2026-11-24T17:06:28.000Z"
-      },
-      {
-        "title": "robot_stream: low-latency WebRTC video + Nav2/teleop for ROS 2 in Flutter (deadman-protected, open source)",
-        "link": "https://discourse.openrobotics.org/t/robot-stream-low-latency-webrtc-video-nav2-teleop-for-ros-2-in-flutter-deadman-protected-open-source/60233",
-        "source": "ROS Discourse",
-        "publishedAt": "2026-11-24T17:06:08.000Z"
-      },
-      {
-        "title": "pnc-diag-mcp: Zero-deserialization offline timing inspector & MCP server for .mcap / .db3 / .bag (no ROS 2 install needed)",
-        "link": "https://discourse.openrobotics.org/t/pnc-diag-mcp-zero-deserialization-offline-timing-inspector-mcp-server-for-mcap-db3-bag-no-ros-2-install-needed/60231",
-        "source": "ROS Discourse",
-        "publishedAt": "2026-11-24T17:04:38.000Z"
-      },
-      {
-        "title": "[CANCELED] APAC friendly Gazebo Contributors meeting - Nov 27, 2026",
-        "link": "https://discourse.openrobotics.org/t/canceled-apac-friendly-gazebo-contributors-meeting-nov-27-2026/60226",
-        "source": "ROS Discourse",
-        "publishedAt": "2026-11-24T15:30:35.000Z"
-      },
-      {
-        "title": "Aerial Robotics Meeting - 26th November 2026",
-        "link": "https://discourse.openrobotics.org/t/aerial-robotics-meeting-26th-november-2026/60208",
-        "source": "ROS Discourse",
-        "publishedAt": "2026-11-24T07:22:55.000Z"
-      },
-      {
-        "title": "New packages for Humble Hawksbill 2026-11-23",
-        "link": "https://discourse.openrobotics.org/t/new-packages-for-humble-hawksbill-2026-11-23/60206",
-        "source": "ROS Discourse",
-        "publishedAt": "2026-11-24T07:00:37.000Z"
-      },
-      {
-        "title": "Where eagles dare: XPeng’s physical AI ambitions prepare for take-off",
-        "link": "https://roboticsandautomationnews.com/2026/11/24/where-eagles-dare-xpengs-physical-ai-ambitions-prepare-for-take-off/107195/",
-        "source": "Robotics & Automation News",
-        "publishedAt": "2026-11-24T14:08:20.000Z"
-      },
-      {
-        "title": "Ati Robotics adopts SimScale AI simulation for autonomous vehicle development",
-        "link": "https://roboticsandautomationnews.com/2026/11/24/ati-robotics-adopts-simscale-ai-simulation-for-autonomous-vehicle-development/107602/",
-        "source": "Robotics & Automation News",
-        "publishedAt": "2026-11-24T09:03:17.000Z"
-      },
-      {
-        "title": "ABB launches ‘world’s first’ industrial motor with built-in AI",
-        "link": "https://roboticsandautomationnews.com/2026/11/24/abb-launches-worlds-first-industrial-motor-with-built-in-ai/107599/",
-        "source": "Robotics & Automation News",
-        "publishedAt": "2026-11-24T08:56:10.000Z"
-      },
-      {
-        "title": "How Work Order Software Organizes Maintenance Tasks End to End",
-        "link": "https://roboticsandautomationnews.com/2026/11/24/how-work-order-software-organizes-maintenance-tasks-end-to-end/107596/",
-        "source": "Robotics & Automation News",
-        "publishedAt": "2026-11-24T08:36:04.000Z"
-      },
-      {
-        "title": "MassRobotics to open marine robotics facility at Boston Fish Pier",
-        "link": "https://roboticsandautomationnews.com/2026/11/24/massrobotics-to-open-marine-robotics-facility-at-boston-fish-pier/107593/",
-        "source": "Robotics & Automation News",
-        "publishedAt": "2026-11-24T07:30:39.000Z"
-      },
-      {
-        "title": "Viabot expands autonomous outdoor cleaning operations across eight US states",
-        "link": "https://roboticsandautomationnews.com/2026/11/24/viabot-expands-autonomous-outdoor-cleaning-operations-across-eight-us-states/107588/",
-        "source": "Robotics & Automation News",
-        "publishedAt": "2026-11-24T07:17:12.000Z"
-      },
-      {
-        "title": "Coventry University leads £6 million research into recycled metals for advanced manufacturing",
-        "link": "https://roboticsandautomationnews.com/2026/11/24/coventry-university-leads-6-million-research-into-recycled-metals-for-advanced-manufacturing/107584/",
-        "source": "Robotics & Automation News",
-        "publishedAt": "2026-11-24T06:51:20.000Z"
-      },
-      {
-        "title": "Yarbo opens SDK beta to developers for modular yard robots",
-        "link": "https://roboticsandautomationnews.com/2026/11/24/yarbo-opens-sdk-beta-to-developers-for-modular-yard-robots/107578/",
-        "source": "Robotics & Automation News",
-        "publishedAt": "2026-11-24T06:34:07.000Z"
-      },
-      {
-        "title": "ASRock Industrial launches ‘robotics-in-a-box’ for physical AI development",
-        "link": "https://roboticsandautomationnews.com/2026/11/24/asrock-industrial-launches-robotics-in-a-box-for-physical-ai-development/107570/",
-        "source": "Robotics & Automation News",
-        "publishedAt": "2026-11-24T06:26:57.000Z"
-      },
-      {
-        "title": "Lab says humanoid robot uses living human neurons to help think",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb0lwQW9la3BkOWdqTUpwU21IM0RWN09QSVlzTGtXNmxwdlRqY3RsVFdWd0psT1dTR3phWENpTHJGeFVWQnc3WU9ZYmNuWDBHU2hyNE8yTmE3Qng3dW1oOV8yNW1zMTd3dU9TTU9vMkVETkR6cThXang4VlI5VmRIRzVTSDg3dXBhR2drSDV4X2pxYnlaMU9RblhKaWV6dzJrUHJsVVVaQ09lUQ?oc=5",
-        "source": "NBC News",
-        "publishedAt": "2026-11-25T01:35:52.000Z"
-      },
-      {
-        "title": "Boxing News: The World’s First Humanoid Robot Boxing Title Bout Held In China » November 24, 2026",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMEZQN1JMNVJLS1JqV05RRXhWNjlhR2JySXQtRGp2RHd4OHBMbU1WMmhHMEwxcWUyTTdaZm94ZURqOC1jclA0b0ZLRWV2bHZ1QVI1NTl1RHoyYUJlelNzcE5zOW16TnRoam5QRG1GMXd2dTg5UUVMWkRleWRubngzRFYxR0hNeWZycDZVYTg2M1B4NnJhckJ3?oc=5",
-        "source": "FightNews",
-        "publishedAt": "2026-11-24T16:06:26.000Z"
-      },
-      {
-        "title": "Soyuz Rocket Launches Cargo Spacecraft with Humanoid Robot from Baikonur",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU3g0UTZYQWVybV9CSFZjV0toeEhQN0NqelNuR011WnE1VlZVRXczaVFjMlhoQ0tZLXNQQTNKcjVYNGtyOENXemNmS2xtbi1qX0NSMklOWnlYa2ZiWnFxVFNMNFJjUU5jQWlqTlI2eW9UWGk1Vm51N2hRNlNaN2w3QXgtZDhSbnh0UXd4ME1CRVdjTFl3UjhhTWo5MjcwZkxKNlhCZVBEdw?oc=5",
-        "source": "Caspian Post",
-        "publishedAt": "2026-11-24T16:04:42.000Z"
-      },
-      {
-        "title": "X Square Robot and Pos Malaysia Sign MoC to Explore Embodied AI in Logistics Automation",
-        "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPNGlrTWU5V1VBQmJrREhyaTNreWRPeTJYRHdrNGxHQ3dWQkVIRzFBc25lUG9NQ3JGRE9uQTdVdlZobjhobE9mODQ3M1JkUGRDVG9PMXlyUEl2ZVNnTW9EbTRUNC1DdVEzbjIxNlJGa1p3RHlFTnhhYzZ2VFNaRnZZN05LdkxSQTc1NVY0b0Fibnhmak5LWGgwT2N3NkJKUGtzSGludXRrejdJVHVVdm5CZ0J1QVhENHNXWFoyam5oaEtERi1QckpGSHBjYUpPU1gyUmFoUTVha291ZHprNnpyaFE1eC1tQnZ4bnhPMU9zbllPam1BUVJmOXJKSHF1YjllcVNCM09nVjJVZWI2S1FvdEVxYUduUnpEbm1oa2xxQU1yVnNk?oc=5",
-        "source": "The Daily Tribune News",
-        "publishedAt": "2026-11-24T08:45:33.000Z"
-      },
-      {
-        "title": "Türkiye launches call for domestic humanoid robot development | Daily Sabah",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNVNneHVwMnY4clNOUHI5aHZFZ0h5SVdmcmVwOS1UMksxY2Z5MDdQSjBWZ3hzRWZULS1vUmhOODBaRFVZNHdWa3F6VktwZVEzLUJueng1Y0VMQjF2YXNkbVNCVXdCd2Z2dUVBNU52WEFTeVlMVEEtblZtVGRjQmJ6dG85RkdiQk9UZEFXVEtveDBKTXhGMDc5QzVmS3dHOWNhb0xMR9IBqgFBVV95cUxOQzQ1MVNvODFtbEU2Mk0xTWhFQ0xQT3Z5Q0E5REJpeVNKLVp3Y3JCaENaSXJFN0lIYjJVSjlkYVd0SHlfZlVlLTFoaUR6bDlRWjVPVlhtdl9QM2Nhb01rdFdrelJEMkZTMzdqTFUwN1pVdmdFeXVXbE1vZEhqcHBkdWowcFNkbVh6eUhLZUJDbmdYMWpoM3BZczhvQ21HZ0ZSTDhVSjFGQTd0UQ?oc=5",
-        "source": "Daily Sabah",
-        "publishedAt": "2026-11-23T16:07:00.000Z"
-      },
-      {
-        "title": "Three U.S. Stocks Cover the Humanoid Robot Value Chain: Systems, AI Chips and Memory",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcmZfNEc2QzNZSWhpSFJQZnRHUmxBRDNVUGJsMFdQeUFRem5tNDhDOVlFNTN1VGNHZlhaSnRSSUxWaTlaTXNUSGpGS0c1czNNak1TTm5uUVpmVzZKdUs3RkxYYlJDN3F3cnpZdUI0VHFEYjYxS3V0ODNVSWJoeGhueHhiSkFta3NneHBsRWgtWk90YlRKZEtaNUstN2d6NFVuMFdjOTBLaEVQNkotSVgzSVByN3U?oc=5",
-        "source": "NAI500",
-        "publishedAt": "2026-11-24T11:50:41.000Z"
-      },
-      {
-        "title": "Elon Musk's humanoid robot carrying suitcases sparks debate over future of human jobs",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNGxRT1ktLUtXbkxkNkVnWFFKeFplWXQxRktEdDRqaEItNjZOYXd0UU1qQ3hfY2doQVduemhyS04xMWVFN1VPczJMbzRyaVJwUzRnSmJOSS1Za2x5U21Hd2Q4ZmprSDBnS2hKYTVseGRVVjF5bGFfMnd2WVplelRNUW5CcVpqUnM0aTJYbko2Z2xrUFFQV0I4ZkZKX2JkdjMycV80VncwWHJNeVg5RnkwbEwzMXpyMkZTYlgxMjZBMzh1X0VFTlJRUmFLMkxweVNSUUU2ZjVWd9IB3AFBVV95cUxPbGFsdnZYMDFmS3dLNnRLaHRPbE9yTFA3bXhseHNzSk0tOHhOY2YxQlRYdXdqSHBQRWtXRlFfSFREU1ZOOTlHYWgxN1ZxQkJieHVYcl80YTQxN0JsSTRqdTlEdnE0eGF4VEwxN042Rk5DOG8zQ0tFb2pTZG41V3o5Yl8zajhjak5md2JlTV9aQTQyNDMtbWNWeWxSSV9xZ3AwQjhGQkNyYUdRX2NRbWdWRldndTdxNTZSMkx5ZVh6NGdFbUhYOXE0NnBid1hlLWc5dVRuTV9yeU1xbEhv?oc=5",
-        "source": "Moneycontrol.com",
-        "publishedAt": "2026-11-25T02:53:20.000Z"
-      },
-      {
-        "title": "Soyuz rocket carrying cargo spacecraft with humanoid robot blasts off from Baikonur",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQkpIZ0NYSnktZExfVlFrWEhiSE1ZaGcwdE1XbkF6VmhVUjNiaWVTNDIyOU9JTGZsVWw0OUZFalVrb1VNS21Uc0pKSW5nUVJ6X0hKT2FCOFJLNFdKREU1QncxQ0V1UFVtTzROMXZjSEZuTUJOM2RMUllES2tabDM1MmJXVm9pelhlQnkwLTI1U2JyXy1hSjhIQjRfZWU0aEx3LVRYcEkyVlAyVWVsbjJsaEZOS0JhZ2dm0gG4AUFVX3lxTE10SDk3Z01fZ09zeUxSVXlIdDVyYkl5SFNPbVJsT0hldlNUWXFBU1c4QzhyQ3hZbzc0QWwzQXBBOHhVNnBZQXBMd0U3Y0tkckpER1hrdEszUy00ak9vNG9RQmVtZVdvWWZZSndQYkJBZDhkMnlqWUVaVkc5ZTB2X19UTHB3NTQ0UUZZTHZLYWd4YTFoVFY1SHh2Y1Z6UzhfS1cxZExTNmEyYk9EZGtJRzVjTURDWTQzSEo?oc=5",
-        "source": "Qazinform",
-        "publishedAt": "2026-11-24T12:44:27.000Z"
-      },
-      {
-        "title": "WIKA Mobile Control Deploys MotrixSim 1.0 by Motphys to Power Its Embodied AI Simulation Base at bauma CHINA",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTmRZbnRiWE5wTG05OFlBZXJDSlZCX25TQldhclNxVjdQeWpCNmVtb0FLUlViWHE5cWZMdGxoVUdrZndyUWlIUW5uQ3VUaGhvazc1NHRRN1dtclV6ZDJtSC1GeWUzR3hENnI1T3FsMzdRNTg4ZDBPNEpJejJPX2VQdEdjVjlLRWNVODlEOEdlWWEwMWhSVms2X2N2cEZidERDZ2JzbTJaZmp2ZlZHWnlSMkQyU0ttY2I4OWZ4Uldla2FpcjByeDhUWGVfaE12N3dH?oc=5",
-        "source": "Macau Business",
-        "publishedAt": "2026-11-24T14:09:00.000Z"
-      },
-      {
-        "title": "X Square Robot partners Pos Malaysia to explore embodied AI in logistics automation",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZWhFQTBsbkpZZG5MQW9nRVRldHhiRXdEMmNNRlF0S01kRDJSbW8wVXFSUExmLWFFMGItVkRscEJXMlJCd1NHcEhKVm0tY0dQbFJ2d1NfTnAzRkRqcGlINWJveDBMVTQwRUpZRy1EaUI5YzZEcWFCQm4xWG9qbVprck94Y1JBRnhBYURFZVNvX2c0aTJEd3FDN1Q5YlBfVkk1NVdkSFlDOVp0WVVpdGVCVmtxWmdfMUtZSWt3?oc=5",
-        "source": "TNGlobal",
-        "publishedAt": "2026-11-24T09:42:45.000Z"
-      },
-      {
-        "title": "YYForce Launches Humanoid Robot for Hotel Concierge Services Using NVIDIA Technology",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOVFqR2V1YzJ4NEZsTEk1ZTBBZjF4MEZLTnoyeXRQZGNNWVBwR2tPSDd3YVpOMVBUMWFJY3AyRlVtT3pMRnNVZlluMUlfRDhtSUs2cm5XaFo1LTVGSTQ0dU9ySjBPNThWRnF6X3BiTjBTbHIwdHpuYmdwdUZ3VVg3dlNKR1dqcm13WEptbDdiMTktMWtjZll4R1ZOSHJfMXRXTW9z?oc=5",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-11-24T15:28:08.000Z"
-      },
-      {
-        "title": "Japan’s Atom Secures $28.3M in Bank Credit to Expand Humanoid Robot Production",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUXdCWkVsVUlOa3NaYmJEN2RfYTRhU3lsQm5JVEwtb2F3SE5YV2IyOUZEWUttS01ubzZxNW1uaDl4WXdzcDZfZUpydnNGczBSOUlhcjg5d3RtSE5iV1FkaDlBOTZZWEFHSVlNaGpaeVVBN1pvTGNORm5ES1Q4SzMxaGdPWklRdWVDVlNnYnFqcUdQVnY5ZHB1c1JsU2JyYnRBZXhzbW5aUmJ3QnVraGFycnVySVo?oc=5",
-        "source": "AI Insider",
-        "publishedAt": "2026-11-24T07:02:21.000Z"
-      },
-      {
-        "title": "Lidar Tech Establishes Presence in Suzhou to Expand Embodied AI Sensor Production",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcGNMYUhIUDZBU3JCUUlFXzFFTGNQaldDbnVxNEd1WU9fd1otanRuRTJoNWxTN1E0RjdtVkk0bE5KVXlVX3BSdk9Cd0lPSE1WWmd5VXFhTkhhQjhrV19XSkhJUXRVbjgxT0VTd1RsNFNtX2RLaGsyOWxPWWFUd2t1Ml9jNHlkbU1kM2lQN0ExWlh1cHl6Um5zVTBudlJDSm1YQWhaM3VRc25aUHdlRFo0TlluVmRJSzM1bWo2Z0M1VnltRDBPcFdZN3gyOFdWc2xXSmswblZmWTA5ZEk?oc=5",
-        "source": "Gasgoo",
-        "publishedAt": "2026-11-24T03:52:01.000Z"
-      },
-      {
-        "title": "Visions of Japan overrun by humanoid robot imports inspire startups",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSVI5NG1kS0VuZ3ZXaFBiM0hDZm9aRGt4bWY0aWFSc3Q5c0hob2tWUnBBcWZPbkpzcktXVVBid3UzMVZ6MnlUOExnaVhrcHRKR01GQlV5OTdaMmEyS3ZSQ1RtcXNzcHdFZWJfUy1kT0hYU21lczE4Y0RtRVJvMUlDMmJwV1k?oc=5",
-        "source": "The Japan Times",
-        "publishedAt": "2026-11-23T05:18:00.000Z"
-      },
-      {
-        "title": "NOETIX Robotics Introduces NOETIX Boomy, a Programmable Humanoid Robot Built for Hands-On Development",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMmZ0X3RYTUJZb3lQd09iZk56Y2dGSzJkRENTYzUtN2tIbWt4MVNxRFp0VWdvSDBUMmlKcWxuS1ZFakZyNlV5ZjNxTl9BekhSVzFQcldmTVRidmstcjNuOGM4ZVJzSVg4bWpXa1RFVzZrLTJCWEw2Q1ZJV2lsOTc3Y05lUXBFa2VRNks0OXZvX0lpaE9FdXpSYXVqWHh5YXlkY1pzYndSTFZlMUZ6?oc=5",
-        "source": "Newswire",
-        "publishedAt": "2026-11-24T15:00:00.000Z"
-      },
-      {
-        "title": "JPMorgan Turns Bullish on China's Humanoid Robot Duo: UBTECH Upgraded to Overweight, Unitree Target Raised to CNY 1,060",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Ta2lqVDNiY1c3VV9yM01EcFpOSUMxR3A4emIyZnFqYWRaLXRlQ1lZalJTbGlKemRGcWx2WUpMWGtUeXBzTURfN0NOdlBvb2xPai15SV9tOGx0cUUyLTVUemh0QU1scXBTR2tQT1BHTk1pNEs5Znc?oc=5",
-        "source": "BigGo Finance",
-        "publishedAt": "2026-11-24T07:25:00.000Z"
-      },
-      {
-        "title": "OYMotion raises hundreds of millions in Series D for embodied AI hands",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONzAwQ0dEMldpdUY4TGE1ZnNNQW5fU1ZvZWFtVllreUF1V1VodG9KaDY1bU5NWE9BdzhPRXM0aFhUUUNPUE8zU29Wdm8wbGdaa3RORFltb1YxVG9oMkNXaXFmRVNiSV9vMUtWYVpJd0NNSHI1QlQwaF94VUE3dlNLZXhqbFdBNU5rb1MtUWdGdVhLQmVyLWZEd2pBS1lHUXFTTXZHS0xYdw?oc=5",
-        "source": "Dealroom",
-        "publishedAt": "2026-11-23T02:30:11.000Z"
-      },
-      {
-        "title": "XPeng to showcase humanoid robot and physical AI advances at AI Day 2026",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNamFBR3F5clM4aHpFRnRQY0ZsUnJpcUNfaGJZN1ZyYjg3YlVXbGVwTFJINWRTUG5tNHBlSzNpWWFVb2VPWVlNcVhKSWE1QTEtMEp0dDVXeW13X3BjSWpmQU5fUzlib3NIX1BjdGk1cFRhR3dnaWh2cnMxT0E2bjk0ZDZyQk5SUDFwdnlxTUdaeGZFVUg2c05wSzFaM2hGSXpuckJ4bVNLMjA4aXdEZDJaOUNtck1fYmJNcGJvS3FvaEstVmtlM1FnMg?oc=5",
-        "source": "Robotics & Automation News",
-        "publishedAt": "2026-11-23T15:41:51.000Z"
-      },
-      {
-        "title": "AI trainers unlock embodied AI's potential",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYjZTcVRETkh0RmN4cDR1bFVBVXR1SkZHZy04ZU1CYWRJbWZTVjY5czNyX3NabHo5NXJ5ZUotNkRzU1F3WFJTNk9YREg3bko0WVR6TFNBSEVNWE8wRGQwSFVWX3lNVzNxRTZCM05MYjJCYTdaQWNrV2Q5MG0tZFFoNFp3?oc=5",
-        "source": "China Daily Global Edition",
-        "publishedAt": "2026-11-24T01:33:04.000Z"
-      },
-      {
-        "title": "China's A-shares: Over 3,100 Stocks Rise at Midday; Humanoid Robot Concept Sees Multiple Consecutive Limit-Ups",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqVWlyTkNLZEZlMjRfQlJGaUppbVREN3JCUDMtXzdRMlZiQS0wR2hwRzJsempKbWhNR3VyWWstNjI1Zm9XOUJITFA4R1ljVnUzLXA3Mld2aFBnaVFmOFQzUjBUcWh6YUdSMWFmR3FpV0cwN0pHT3c?oc=5",
-        "source": "BigGo Finance",
-        "publishedAt": "2026-11-24T04:35:00.000Z"
-      },
-      {
-        "title": "China's A-share turnover swells to 1.66 trillion yuan as humanoid robot stocks buck the trend with wave of limit-ups",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45bWtfendxQ3p1VlF2SnRZWHllQ1ktQjkyOHNEOHg3MXFqcmtIclRld2laN05KWkxkeUhRUkhYSFJ1WktFek5yZ0VOVHd5N0JpN1dBTU9MaTVmbFdIcEhYWTBwU0dFdWVITFd1VUx0dkI4eW5XZkE?oc=5",
-        "source": "BigGo Finance",
-        "publishedAt": "2026-11-24T07:35:00.000Z"
-      },
-      {
-        "title": "Unitree Robotics shares surge 20% as humanoid robot companies rally on policy support, investor optimism",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5TUF9GRFY1aXF4NThEc3NhX0o0UGJVNkVyd29Wblh6Sk1taHRqM1daQTZwUkI0YUdPM0hJRUNhT0xIcTAxb2dXYkJaTF9BN0NuQzBjM2lVeVhaTS1yZWMwM2V3?oc=5",
-        "source": "Global Times",
-        "publishedAt": "2026-11-23T11:07:00.000Z"
-      },
-      {
-        "title": "YYForce (NASDAQ: YFOR) Launches Trained Humanoid Robot for",
-        "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQYnNWYnNTVEt5Zk1oM3l4RmdleE5GR1g0RXlDSWVPdW9NUVZDdkk1QnJ5Nm9PYjZrMUViZmlnT1B5eGhWTEptajdsZGlKQnQ1bUw1OFpzZ0xGbGtkV2R4TzVkc3ozZVd0VHN0UWM2X2kycFhNdnBGZF9fN0Y5R19iY2dXMTV4YWxaRGRRVHZVWVFiY21MM0VqNThaQlpqZ1dXa2c1ZHZ0a3JDdm9pdWg4WkMwOS1aYjZKYmY1S195Sld1TXVhcjVrV3RlLVhiTmw0MlVZVEpBT1A5MDhDWVJtdF9UQ3BQYlRReXZwMW43VjNINWYwZWF5LWNkSUJuZGdLUHNaMjBHLWlOSWp3WXNVYk1MR1RaUVU?oc=5",
-        "source": "GlobeNewswire",
-        "publishedAt": "2026-11-24T12:35:00.000Z"
       }
     ]
   }
